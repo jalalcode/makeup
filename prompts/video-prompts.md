@@ -306,3 +306,37 @@ Shot A: MANAR clamps a lash curler near the roots without touching the skin, the
 Shot B: Macro: she pulls the wand out without pumping, wipes the excess, and wiggles it at the roots before sweeping up, angling outer lashes outward.
 Shot C: She looks down for a few seconds while the mascara dries; then looks up: lifted lashes, no smudge on the hooded lid. [Style block]
 ```
+
+## 9. الوحدة السادسة: الشخصيات والمشاهد
+
+| الشخصية | الدرس | الوصف الثابت |
+|---|---|---|
+| خديجة | 6.1 | نفس وصف `KHADIJA` في القسم 3 (الدرس 1.2)، مع صورتها المرجعية نفسها؛ هنا بفستان مناسبة ناعم بدل البلوزة |
+| رجاء | 6.2 | نفس وصف `RAJAA` في القسم 5 (الدرس 2.5)، مع صورتها المرجعية نفسها |
+| فاطمة | 6.3 | `FATIMA_B: a 22-year-old Arab student, wheat skin with warm undertone, wearing a terracotta hijab and a cream knit top` (شخصية مختلفة عن فاطمة الزهراء في الوحدة الثالثة: استعملي معرّفاً مختلفاً وصورة مرجعية مختلفة) |
+| إيمان | 6.4 | `IMANE: a 26-year-old Arab bride, light-medium skin, slightly dry lips, wearing an ivory bridal robe and a delicate lace headscarf, in a softly lit bridal room` |
+
+**6.1 (المثال):**
+```
+Shot A: Macro: KHADIJA, sharpened rose lip pencil in hand, draws a tiny X crossing just above the dip of her Cupid's bow.
+Shot B: She follows the upper lip edge with short connected strokes from each peak to the mouth corner, then outlines the lower lip from the center out.
+Shot C: She fills with rose lipstick, taps a tiny dot of highlight above each peak, and cleans the edge with a fine brush of concealer; the bow looks crisp and natural. [Style block]
+```
+**6.2 (المثال):**
+```
+Shot A: Close-up: RAJAA's thin upper lip beside a fuller lower lip, natural light.
+Shot B: With a lip pencil close to her natural lip color, she overlines just the center of the upper lip by under a millimeter at the peaks, returning exactly to the natural edge before the corners.
+Shot C: She fills both lips with a medium shade, adds a clear gloss to the center of the upper lip and a dot of highlight above the bow; balanced, natural lips from a distance. [Style block]
+```
+**6.3 (المثال):**
+```
+Shot A: FATIMA_B in daylight wears a cool pink lipstick that makes her warm skin look dull.
+Shot B: She swatches three unbranded shades on her fingertips: caramel nude, brick, and a matte copper red.
+Shot C: Quick cuts: caramel nude with a backpack at university, brick at a family visit, copper red at a wedding; her skin looks brighter each time. [Style block]
+```
+**6.4 (المثال):**
+```
+Shot A: IMANE gently buffs her lips with a damp tissue, applies a fragrance-free balm, then blots the excess.
+Shot B: Macro: she lines and fully fills her lips with pencil, applies lipstick with a brush from the center outward, blots on a tissue, and dusts translucent powder through a thin tissue.
+Shot C: A second coat and a clean edge with concealer; later, at the celebration (blurred guests), she drinks through a straw and her color stays intact. [Style block]
+```
