@@ -127,3 +127,50 @@ LAYLA smiles to camera and gives a small congratulating gesture; behind her, sof
 3. سجّلي الصوت من عمود «النص المنطوق»، ثم ركّبي اللقطات على الصوت.
 4. أضيفي الشرائح والرسوم من `images/` والنصوص العربية في المونتاج.
 5. ضعي في الوصف وفي زاوية الفيديو: «مشاهد مولَّدة بالذكاء الاصطناعي لأغراض التوضيح».
+
+## 5. الوحدة الثانية: الشخصيات والمشاهد
+
+| الشخصية | الدرس | الوصف الثابت |
+|---|---|---|
+| مريم | 2.1 | `MARYAM: a 28-year-old Arab engineer, light-medium skin, oval face, dark hair pulled back fully from the forehead, wearing a light blue shirt` |
+| حنان | 2.2 | `HANAN: a 33-year-old Arab pharmacist, medium golden skin with warm undertone, wearing a soft mustard hijab and a white blouse` |
+| كوثر | 2.3 | `KAWTHAR: a 19-year-old Arab student, light wheat skin with a slightly shiny T-zone, curly dark hair in a bun, wearing a grey hoodie` |
+| بشرى | 2.4 | `BUSHRA: a 31-year-old Arab designer, tan skin, almond eyes with hooded lids, wearing a black turtleneck and a light taupe hijab` |
+| رجاء | 2.5 | `RAJAA: a 37-year-old Arab accountant, medium brown skin, thin upper lip with a clearly defined Cupid's bow, wearing a navy hijab` |
+| هاجر | 2.6 | `HAJAR: a 29-year-old Arab teacher, light skin with warm undertone, round face, round eyes, full lips, short dark bob haircut, wearing a coral cardigan` |
+
+**2.1 (المثال):**
+```
+Shot A: MARYAM stands by a window, hair pulled back, holding her phone straight at eye level and taking a front-facing photo.
+Shot B: Overhead close-up: a printed photo of her face on a desk; her hand lays a small transparent ruler across the forehead, the cheekbones and the jaw, then vertically from hairline to chin, writing small numbers (unreadable).
+Shot C: She traces the outline of her reflection on a mirror with a kohl pencil, steps back and nods: an oval shape. [Style block]
+```
+**2.2 (المثال):**
+```
+Shot A: Close-up of HANAN's inner wrist in daylight by a window, greenish veins visible.
+Shot B: She holds a gold bracelet, then a silver one, next to her cheek, comparing in the mirror; the gold makes her skin glow.
+Shot C: She drapes an ivory scarf, then a bright white scarf, under her chin; she smiles at the ivory one. [Style block]
+```
+**2.3 (المثال):**
+```
+Shot A: KAWTHAR washes her face with a gentle cleanser at a bathroom sink, pats it dry with a soft towel.
+Shot B: A wall clock or phone timer suggests thirty minutes passing (no readable numbers).
+Shot C: Close-up: she presses a white tissue on her forehead and nose, the tissue shows a light oily mark; then on her cheek, the tissue stays clean. [Style block]
+```
+**2.4 (المثال):**
+```
+Shot A: Close-up of BUSHRA looking straight ahead into a mirror, eyes open, her hooded lid covering most of the mobile lid; a freshly drawn eyeliner disappears under the fold.
+Shot B: She holds a thin pencil horizontally across the inner corner of her eye to compare the outer corner level.
+Shot C: She writes a short note in a notebook (unreadable) and nods with understanding. [Style block]
+```
+**2.5 (المثال):**
+```
+Shot A: Overhead: a printed close-up photo of RAJAA's lips; her hand draws a horizontal line where the lips meet and measures each lip with a small ruler.
+Shot B: Close-up of RAJAA applying a medium rose lipstick, then tapping a tiny highlight above her Cupid's bow; her upper lip now looks balanced. [Style block]
+```
+**2.6 (المثال):**
+```
+Shot A: HAJAR at a sunny desk opens a notebook and writes a title at the top of a page (unreadable), then fills a neat table of eight rows.
+Shot B: She glues small printed diagrams of face shapes and eye shapes beside the table and circles one in each.
+Shot C: In a store aisle, she checks a note on her phone, then confidently picks one unbranded foundation bottle. [Style block]
+```
