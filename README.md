@@ -6,7 +6,7 @@
 
 **الحالة:** الوحدات الثماني كاملة (43 درساً + اختبارات + 39 رسماً توضيحياً في `images/`).
 
-**السيناريوهات:** الوحدات 1 إلى 4 في `scripts/ar/`. **البرومبتات:** `prompts/video-prompts.md` (فيديو بشخصيات طبيعية) و`prompts/image-prompts.md` (Shorts ومونتاج وصفحة تعريفية وإعلانات).
+**السيناريوهات:** الوحدات 1 إلى 5 في `scripts/ar/`. **البرومبتات:** `prompts/video-prompts.md` (فيديو بشخصيات طبيعية) و`prompts/image-prompts.md` (Shorts ومونتاج وصفحة تعريفية وإعلانات).
 
 إعادة البناء: `python tools/build_course.py . --lang ar` · إعادة الرسوم: `cd tools && python make_face_diagrams.py ../images && python make_shape_diagrams.py ../images && python make_contour_diagrams.py ../images && python make_base_diagrams.py ../images && python make_eye_diagrams.py ../images && python make_lip_diagrams.py ../images && python make_look_diagrams.py ../images && python make_style_diagrams.py ../images` (تحويل SVG إلى PNG يتم بمتصفح، مثل Playwright).
 

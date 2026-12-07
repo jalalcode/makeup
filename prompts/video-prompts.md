@@ -256,3 +256,53 @@ Shot A: ILHAM applies a hydrating foundation and under-eye concealer, then cream
 Shot B: She dabs a peach cream blush low and slightly horizontal on her cheeks, sets with a light veil of translucent powder, and adds satin highlight on the cheekbones and above the Cupid's bow.
 Shot C: She stands by a window turning her face left and right, notices a faint line under her left cheekbone, and blends it away with small circular motions. [Style block]
 ```
+
+## 8. الوحدة الخامسة: الشخصيات والمشاهد
+
+| الشخصية | الدرس | الوصف الثابت |
+|---|---|---|
+| خولة | 5.1 | `KHAWLA: a 23-year-old Arab student, round face, light-medium skin, short straight dark brows, wearing a mustard hijab and a denim shirt` |
+| رقية | 5.2 | `RUQAYYA: a 30-year-old Arab photographer, black hair, warm medium skin, brows sparse at the tail, wearing a dark green hijab and a utility vest` |
+| لمياء | 5.3 | `LAMYAA: a 33-year-old Arab teacher, brown eyes, medium lids, wheat skin, wearing a coral hijab and a beige blouse` |
+| بشرى | 5.4 | نفس وصف `BUSHRA` في القسم 5 (الدرس 2.4)، مع صورتها المرجعية نفسها |
+| نادية | 5.5 | `NADIA: a 31-year-old Arab nurse, downturned eyes, tan skin, wearing a navy hijab and light-blue scrubs` |
+| منار | 5.6 | `MANAR: a 24-year-old Arab student, straight lashes and hooded lids, fair skin, long dark hair in a low ponytail, wearing a lavender sweater` |
+
+**تنبيه خاص بالكحل (5.5):** لا تُظهري في الفيديو كحلاً تقليدياً بعلامة أو عبوة معروفة. استعملي عبوة سوق عامة بلا كتابة، وقلماً بلا علامة تجارية.
+
+**5.1 (المثال):**
+```
+Shot A: KHAWLA holds a slim pencil vertically from the side of her nostril up to the start of her brow in a mirror.
+Shot B: She angles the pencil across the outer edge of her iris and marks a tiny dot for the arch, then angles it through the outer eye corner; her short tail ends before the line.
+Shot C: She lightly sketches a higher arch with a soft angle with a brow pencil, connecting the three dots; no tweezers in sight. [Style block]
+```
+**5.2 (المثال):**
+```
+Shot A: Close-up: RUQAYYA's harsh black-pencil brows; she wipes them off with a cotton pad.
+Shot B: She brushes the hairs upward with a spoolie, then draws short hair-like strokes in a dark brown pencil along the sparse tail.
+Shot C: Light upward strokes at the brow head only, a quick blend with the spoolie, then clear brow gel; soft, natural brows in daylight. [Style block]
+```
+**5.3 (المثال):**
+```
+Shot A: Macro: LAMYAA sweeps a matte medium-brown shade into her crease with a fluffy brush in windshield-wiper motions.
+Shot B: She pats a golden shade onto the mobile lid with a fingertip, then presses a deep brown into the outer V and blends toward the crease.
+Shot C: A beige shade on the brow bone and inner corner; she opens her eyes to the window light, showing soft depth with no harsh edges. [Style block]
+```
+**5.4 (المثال):**
+```
+Shot A: BUSHRA, eyes open looking straight into the mirror, places a tiny pencil dot just above her hooded fold.
+Shot B: Eyes closed, she blends a transition shade up to that dot, above her natural crease, and lifts a deeper shade at the outer corner.
+Shot C: She opens her eyes: the depth stays visible above the fold, and a light shimmer on the lid catches the light as she blinks. [Style block]
+```
+**5.5 (المثال):**
+```
+Shot A: NADIA sets aside an unlabeled market kohl pot and picks up a plain, unbranded eye pencil with an ingredients sheet beside it.
+Shot B: Macro: she draws a thin line along the upper lash line, starting the wing slightly before the outer corner and angling it toward the tail of the brow.
+Shot C: No liner on the outer lower lash line; her eye looks lifted and fresh as she smiles at the mirror. [Style block]
+```
+**5.6 (المثال):**
+```
+Shot A: MANAR clamps a lash curler near the roots without touching the skin, then again at the middle of the lashes.
+Shot B: Macro: she pulls the wand out without pumping, wipes the excess, and wiggles it at the roots before sweeping up, angling outer lashes outward.
+Shot C: She looks down for a few seconds while the mascara dries; then looks up: lifted lashes, no smudge on the hooded lid. [Style block]
+```
