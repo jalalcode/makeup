@@ -69,8 +69,9 @@ def main():
                     problems.append(f"{l['id']}: quiz needs 5 questions × 4 options")
                 if len({q["answer"] for q in quiz}) < 3:
                     warnings.append(f"{l['id']}: correct letters vary little")
-                if d.get("سيناريو الفيديو") != PLACEHOLDER[lang]:
-                    problems.append(f"{l['id']}: video section must hold only the placeholder")
+                video = d.get("سيناريو الفيديو", "")
+                if video != PLACEHOLDER[lang] and not video.startswith("| المشهد |"):
+                    problems.append(f"{l['id']}: video section must hold the placeholder or a scene table")
                 if not meta.get("sources"):
                     problems.append(f"{l['id']}: no source")
                 if not meta.get("reviewed"):
