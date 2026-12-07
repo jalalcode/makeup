@@ -174,3 +174,44 @@ Shot A: HAJAR at a sunny desk opens a notebook and writes a title at the top of 
 Shot B: She glues small printed diagrams of face shapes and eye shapes beside the table and circles one in each.
 Shot C: In a store aisle, she checks a note on her phone, then confidently picks one unbranded foundation bottle. [Style block]
 ```
+
+## 6. الوحدة الثالثة: الشخصيات والمشاهد
+
+| الشخصية | الدرس | الوصف الثابت |
+|---|---|---|
+| أسماء | 3.1 | `ASMAA: a 29-year-old Arab office employee, light-medium skin with an oily T-zone, wearing a lilac hijab and a white shirt` |
+| زهرة | 3.2 | `ZAHRA: a 20-year-old Arab student, wheat-tan skin with olive undertone, long dark hair in a braid, wearing a denim jacket` |
+| فاطمة الزهراء | 3.3 | `FATIMA: a 36-year-old Arab mother, light skin, soft bluish under-eye circles and mild redness beside the nose, wearing a sage-green hijab` |
+| سهام | 3.4 | `SIHAM: a 25-year-old Arab bride-to-be, deep brown skin with combination type, wearing an ivory satin robe and a soft white headscarf` |
+| أمل | 3.5 | `AMAL: a 42-year-old Arab seamstress, medium skin, a few small blemishes on the cheeks, wearing a teal hijab and a cardigan, in a bright home sewing corner` |
+
+**3.1 (المثال):**
+```
+Shot A: ASMAA washes her face at a sink with a gentle cleanser, pats dry.
+Shot B: She replaces a heavy cream jar with a light gel moisturizer (unbranded), applies it, then a light sunscreen; she waits, glancing at the window light.
+Shot C: She taps a mattifying primer only on her nose and forehead, then applies foundation that stays smooth. [Style block]
+```
+**3.2 (المثال):**
+```
+Shot A: In a bright store near the entrance, ZAHRA swatches three unbranded foundation shades as stripes along her jawline, from cheek to neck.
+Shot B: She steps into daylight by the door and looks in a hand mirror; one stripe disappears completely into her skin.
+Shot C: At home she dots foundation on forehead, cheeks, nose and chin and blends outward with a damp sponge down to the neck; no visible line. [Style block]
+```
+**3.3 (المثال):**
+```
+Shot A: Close-up: FATIMA after foundation, the redness beside her nose is already gone, but a grey-blue shadow remains under the inner eye.
+Shot B: Macro: she taps a tiny amount of peach corrector only on the darkest area near the inner corner of the eye.
+Shot C: She dots a concealer one shade lighter on top and taps it with her ring finger; her eyes look fresh and rested. [Style block]
+```
+**3.4 (المثال):**
+```
+Shot A: SIHAM looks at a trial photo on a phone screen showing white patches under her eyes (blurred, no readable UI).
+Shot B: She presses a skin-toned loose powder with a soft brush only on her T-zone, a very light touch under the eyes.
+Shot C: Eyes closed, she mists a setting spray from arm's length; then a friend takes a flash photo and they smile at the result. [Style block]
+```
+**3.5 (المثال):**
+```
+Shot A: AMAL washes makeup brushes under lukewarm water, bristles pointing down, with gentle soap, until the water runs clear.
+Shot B: The brushes lie flat to dry on a clean towel; she sets a reminder on her phone (no readable text).
+Shot C: She throws away an old dried mascara, then dabs a small amount of a new product on her inner forearm for a patch test. [Style block]
+```
