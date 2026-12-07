@@ -215,3 +215,44 @@ Shot A: AMAL washes makeup brushes under lukewarm water, bristles pointing down,
 Shot B: The brushes lie flat to dry on a clean towel; she sets a reminder on her phone (no readable text).
 Shot C: She throws away an old dried mascara, then dabs a small amount of a new product on her inner forearm for a patch test. [Style block]
 ```
+
+## 7. الوحدة الرابعة: الشخصيات والمشاهد
+
+| الشخصية | الدرس | الوصف الثابت |
+|---|---|---|
+| صفاء | 4.1 | `SAFAA: a 32-year-old Arab office employee, wheat-tan skin with warm undertone, wearing a camel hijab and a navy blazer` |
+| منى | 4.2 | `MONA: a 34-year-old Arab teacher, round face, light-medium skin, wearing a soft blue hijab and a grey cardigan` |
+| ريم | 4.3 | `REEM: a 22-year-old Arab student, wheat skin with combination type, a clearly defined Cupid's bow, dark wavy hair tied back, wearing a cream sweater` |
+| سناء | 4.4 | `SANAA: a 38-year-old Arab lawyer, long oblong face, fair skin with cool undertone, wearing a burgundy hijab and a black suit jacket` |
+| إلهام | 4.5 | `ILHAM: a 27-year-old Arab nurse, heart-shaped face, medium skin with warm undertone and dry type, wearing a mint hijab and a white top` |
+
+**4.1 (المثال):**
+```
+Shot A: SAFAA looks in a mirror; an orange shimmering bronzer under her cheekbones reads as a flat patch of color.
+Shot B: She swatches a matte neutral-brown contour stick on her jawline beside a window and compares it with the bronzer; the matte shade melts into a soft shadow.
+Shot C: She sculpts under the cheekbones with the matte shade and sweeps a light bronzer on the top of her forehead and cheeks; a natural, warm result. [Style block]
+```
+**4.2 (المثال):**
+```
+Shot A: MONA presses two fingertips under her cheekbone to find the hollow.
+Shot B: She draws an angled contour line from the top of her ear toward the corner of her mouth, stopping below the middle of the eye, then touches the sides of the forehead and jaw.
+Shot C: She blends upward and outward with a clean sponge, adds a vertical highlight down the center of the forehead, nose and chin; her face looks gently longer. [Style block]
+```
+**4.3 (المثال):**
+```
+Shot A: Macro: REEM taps a champagne satin highlighter on the top of her cheekbone with a fingertip.
+Shot B: A tiny dot on the inner eye corner and a thin line down the bridge of the nose; her forehead stays bare.
+Shot C: Extreme close-up: two tiny dots of highlight just above the peaks of her Cupid's bow; the lip line catches the window light. [Style block]
+```
+**4.4 (المثال):**
+```
+Shot A: SANAA, mid-shot, with blush swept diagonally toward the temple, making her long face look longer.
+Shot B: She smiles to find the apple of her cheek and dabs a dusty-rose blush on it with a fluffy brush.
+Shot C: She blends horizontally toward the ear, not upward; side-by-side feel of a more balanced face with a natural flush. [Style block]
+```
+**4.5 (المثال):**
+```
+Shot A: ILHAM applies a hydrating foundation and under-eye concealer, then cream contour on the sides of her forehead and temples, and a tiny touch on the chin tip.
+Shot B: She dabs a peach cream blush low and slightly horizontal on her cheeks, sets with a light veil of translucent powder, and adds satin highlight on the cheekbones and above the Cupid's bow.
+Shot C: She stands by a window turning her face left and right, notices a faint line under her left cheekbone, and blends it away with small circular motions. [Style block]
+```
