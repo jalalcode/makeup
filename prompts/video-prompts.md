@@ -340,3 +340,46 @@ Shot A: IMANE gently buffs her lips with a damp tissue, applies a fragrance-free
 Shot B: Macro: she lines and fully fills her lips with pencil, applies lipstick with a brush from the center outward, blots on a tissue, and dusts translucent powder through a thin tissue.
 Shot C: A second coat and a clean edge with concealer; later, at the celebration (blurred guests), she drinks through a straw and her color stays intact. [Style block]
 ```
+
+## 10. الوحدة السابعة: الشخصيات والمشاهد
+
+أسماء هذه الوحدة تتكرر مع شخصيات سابقة، لكنهن نساء مختلفات (أعمار ومهن مختلفة). استعملي المعرّفات أدناه وصوراً مرجعية جديدة، ولا تخلطيهن بـ SALMA وASMAA وAMINA وZAINAB.
+
+| الشخصية | الدرس | الوصف الثابت |
+|---|---|---|
+| سلمى | 7.1 | `SALMA_B: a 29-year-old Arab nurse, oval face, light-medium skin with combination type, wearing a white hijab and a light cardigan, in a small bright bathroom at dawn` |
+| أسماء | 7.2 | `ASMAA_B: a 34-year-old Arab accountant, oily skin with warm undertone, wearing a chocolate-brown hijab and a cream blazer, in a modern office` |
+| آمنة | 7.3 | `AMNA: a 31-year-old Arab woman, almond eyes with slightly hooded lids, medium skin with neutral undertone, wearing an elegant dusty-rose hijab and a satin evening abaya` |
+| زينب | 7.4 | `ZAINAB_B: a 24-year-old Arab bride-to-be, medium skin with warm undertone and combination type, wearing a soft peach robe and a light headscarf` |
+| شيماء | 7.5 | `SHAIMAA: a 27-year-old Arab graphic designer, light-medium skin, wearing a slate-grey hijab and a striped shirt` |
+
+**7.1 (المثال):**
+```
+Shot A: SALMA_B at dawn applies a light moisturizer and sunscreen; a phone stopwatch runs on the counter (no readable text).
+Shot B: Quick cuts: tinted moisturizer with fingers, concealer under the eyes only, tinted brow gel, lash curler then mascara.
+Shot C: She dabs the same cream blush on her cheeks and lips, sweeps light powder on forehead and nose, and steps out the door, fresh and natural. [Style block]
+```
+**7.2 (المثال):**
+```
+Shot A: Morning: ASMAA_B applies a mattifying primer and a medium-coverage foundation, then a soft warm bronzer under the cheekbone.
+Shot B: A warm brown shade in the crease and a thin brown line at the lash line; she lines and fills her lips, then a caramel satin nude.
+Shot C: Midday at her desk under office light: she presses a blotting paper, then pressed powder, and refreshes her lipstick in a compact mirror. [Style block]
+```
+**7.3 (المثال):**
+```
+Shot A: AMNA, eyes open, marks where the color must show above her hooded fold, then blends a brown transition shade there.
+Shot B: Macro: deep brown on the lid and outer V blended up and out, a tiny gold shimmer in the center of the lid, kohl pencil on the upper tightline, two coats of mascara.
+Shot C: Dusty-rose lips, soft blush, a mist of setting spray; she walks into a softly lit engagement hall (blurred guests). [Style block]
+```
+**7.4 (المثال):**
+```
+Shot A: ZAINAB_B at a makeup trial with a makeup artist, wearing a top close to her dress color.
+Shot B: Her friend takes photos with and without flash; on the phone screen (no readable UI) the flash photo shows a white cast under her eyes.
+Shot C: The artist swaps the powder; a new flash photo looks natural. Later, a small bag with lipstick, tissues and cotton swabs is handed to her sister. [Style block]
+```
+**7.5 (المثال):**
+```
+Shot A: SHAIMAA by a window takes a daylight selfie and frowns at a line on her jaw and heavy powder under her eyes.
+Shot B: She swatches two foundation shades on her jaw and picks the one that disappears; she lightly re-powders under the eyes with a small brush.
+Shot C: She checks a mascara's opening date on a sticker (no readable text), throws it away, steps back one meter from the mirror and smiles. [Style block]
+```
