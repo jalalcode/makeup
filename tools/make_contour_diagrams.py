@@ -98,7 +98,7 @@ def light_shadow():
     b += f'<circle cx="570" cy="290" r="130" fill="url(#sph)"/>'
     b += f'<text x="570" y="470" text-anchor="middle" font-size="22" font-weight="bold" fill="{INK}" direction="rtl">مع الضوء والظل: يبدو بارزاً</text>'
     b += label(520, 240, 380, 140, "الضوء يُقرّب", "Light brings forward", "L")
-    b += label(650, 370, 790, 420, "الظل يُبعد", "Shadow pushes back", "R")
+    b += label(650, 370, 715, 430, "الظل يُبعد", "Shadow pushes back", "R")
     rows = [("الضوء (Highlight)", "لون أفتح من البشرة، لامع أو ساتان، على أعلى نقاط العظام"),
             ("الظل (Contour)", "لون أغمق بدرجتين، مطفي ومائل إلى البرودة، في التجاويف"),
             ("البرونزر (Bronzer)", "لون دافئ يحاكي أثر الشمس، وليس بديلاً عن الكونتور")]

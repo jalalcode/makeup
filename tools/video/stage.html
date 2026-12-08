@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Readex;src:url(fonts/ReadexPro-Medium.ttf);font-weight:500}
+@font-face{font-family:Readex;src:url(fonts/ReadexPro-Bold.ttf);font-weight:700}
+:root{--accent:#b0306a;--accent2:#e8a0b8;--bg:#fffaf6;--bg2:#f8e9e4;--ink:#3b2a2a;--muted:#8a6f6f;--card:#ffffff;--good:#2e7d4f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1920px;height:1080px;overflow:hidden;font-family:Readex,sans-serif;font-weight:500;color:var(--ink);
+ background:radial-gradient(ellipse at 80% 10%,#fde8ef 0%,var(--bg) 45%,var(--bg2) 100%)}
+#chrome{position:absolute;top:36px;right:60px;left:60px;display:flex;justify-content:space-between;align-items:center;font-size:30px;color:var(--muted)}
+#chrome .badge{background:var(--accent);color:#fff;border-radius:40px;padding:8px 26px;font-weight:700}
+#chrome .brand{display:flex;align-items:center;gap:14px;font-weight:700;color:var(--accent)}
+#stage{position:absolute;top:120px;bottom:210px;right:110px;left:110px}
+.scene{position:absolute;inset:0;display:flex;gap:60px;align-items:center}
+.col{flex:1;display:flex;flex-direction:column;justify-content:center;gap:26px;min-width:0}
+h1{font-size:72px;font-weight:700;color:var(--accent);line-height:1.25}
+h1 .w{display:inline-block}
+.sub{font-size:34px;color:var(--muted)}
+.item{font-size:40px;line-height:1.45;background:var(--card);border-radius:22px;padding:18px 30px;box-shadow:0 6px 24px #b0306a14;
+ border-right:10px solid var(--accent);display:flex;gap:20px;align-items:baseline}
+.item .n{color:var(--accent);font-weight:700;min-width:1.2em}
+.item.done{opacity:.55}
+.col:only-child{max-width:1350px;margin-right:0}
+.img{flex:1.05;display:flex;align-items:center;justify-content:center;min-width:0;height:100%}
+.img .frame{background:#fff;border-radius:28px;box-shadow:0 10px 40px #b0306a22;padding:18px;overflow:hidden;position:relative}
+.img img{display:block;max-width:100%;max-height:640px}
+.crop{overflow:hidden;border-radius:20px;position:relative}
+.crop img{position:absolute;max-width:none;max-height:none}
+.tag{position:absolute;top:22px;right:22px;background:var(--accent);color:#fff;font-size:28px;border-radius:30px;padding:6px 20px;font-weight:700}
+.demo-label{position:absolute;bottom:20px;left:24px;font-size:24px;color:#fff;background:#3b2a2acc;border-radius:20px;padding:4px 16px}
+.banner{font-size:44px;font-weight:700;color:#fff;background:var(--accent);border-radius:24px;padding:22px 34px;text-align:center}
+.pair{display:flex;gap:40px;justify-content:center;align-items:flex-end}
+.pair .cap{text-align:center;font-size:36px;font-weight:700;margin-top:14px}
+#caption{position:absolute;bottom:56px;left:0;right:0;display:flex;justify-content:center}
+#caption .box{background:#3b2a2ae6;color:#fff;font-size:46px;font-weight:700;border-radius:22px;padding:16px 36px;max-width:1600px;text-align:center;line-height:1.5}
+#caption .w{color:#ffffffaa}
+#caption .w.on{color:#ffd1e1}
+#caption .w.said{color:#fff}
+#full{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;text-align:center}
+#full .logo{width:220px;height:220px}
+#full .t1{font-size:84px;font-weight:700;color:var(--accent)}
+#full .t2{font-size:40px;color:var(--muted)}
+#full .t3{font-size:52px;font-weight:700}
+</style></head>
+<body>
+<div id="chrome"><div class="badge" id="badge"></div><div class="brand"><svg width="44" height="44" viewBox="0 0 100 100"><use href="#logo"/></svg><span id="brand"></span></div></div>
+<div id="stage"></div>
+<div id="caption"></div>
+<div id="full"></div>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="logo" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#b0306a"/>
+<path d="M22 58 Q36 44 50 54 Q64 44 78 58 Q64 74 50 70 Q36 74 22 58Z" fill="#fff"/>
+<path d="M38 52 Q44 46 50 52 Q56 46 62 52" fill="none" stroke="#b0306a" stroke-width="3"/>
+<circle cx="50" cy="28" r="6" fill="#ffd1e1"/></symbol></defs></svg>
+<script src="stage.js"></script>
+</body></html>
