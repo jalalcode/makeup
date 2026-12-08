@@ -383,3 +383,62 @@ Shot A: SHAIMAA by a window takes a daylight selfie and frowns at a line on her 
 Shot B: She swatches two foundation shades on her jaw and picks the one that disappears; she lightly re-powders under the eyes with a small brush.
 Shot C: She checks a mascara's opening date on a sticker (no readable text), throws it away, steps back one meter from the mirror and smiles. [Style block]
 ```
+
+## 11. الوحدة الثامنة: الشخصيات والمشاهد
+
+ليلى ومريم وأسماء وهاجر في هذه الوحدة نساء مختلفات عن صاحبات الأسماء نفسها سابقاً (والمدرّبة LAYLA شخصية ثابتة لا تُستعمل هنا). استعملي المعرّفات أدناه وصوراً مرجعية جديدة. أما حنان (8.6) فهي نفسها حنان الوحدة الثانية.
+
+| الشخصية | الدرس | الوصف الثابت |
+|---|---|---|
+| ليلى | 8.1 | `LAILA_B: a 35-year-old Arab teacher, pear body shape (hips clearly wider than shoulders), light-medium skin, wearing a teal hijab and a loose cream blouse with dark trousers` |
+| مريم | 8.2 | `MARYAM_B: a 28-year-old Arab woman, fair skin with warm undertone, light-brown hair visible at the hairline under a loose wrap, hazel eyes, no makeup, in daylight by a window` |
+| نوال | 8.3 | `NAWAL: a 26-year-old Arab woman, round face, short neck, medium skin, wearing a soft grey hijab` |
+| عائشة | 8.4 | `AISHA: a 40-year-old Arab woman, apple body shape, medium-deep skin, wearing a navy hijab` |
+| أسماء | 8.5 | `ASMAA_C: a 23-year-old Arab student, long oblong face, warm medium skin (autumn palette), trying hijab styles in front of a mirror` |
+| حنان | 8.6 | نفس وصف `HANAN` في القسم 5 (الدرس 2.2)، بوجه دائري، مع صورتها المرجعية نفسها؛ هنا بعباءة كحلية وحجاب خوخي |
+| هاجر | 8.7 | `HAJAR_B: a 30-year-old Arab engineer, square face, cool undertone, clearly defined Cupid's bow, rectangle body shape, wearing a blue-grey abaya with a thin belt and a lavender hijab` |
+
+**تنبيه خاص بالوحدة الثامنة:** مشاهد القياس والقصّات بملابس محتشمة كاملة دائماً، والقياس فوق الملابس. لا لقطات قريبة للجسم؛ اكتفي بلقطات متوسطة ورسوم توضيحية للأشكال.
+
+**8.1 (المثال):**
+```
+Shot A: LAILA_B in a fitting room frowns as a pair of trousers feels tight at the hips while the blouse fits well.
+Shot B: At home, fully clothed, her sister measures her shoulders with a soft tape measure over a light top; LAILA_B writes numbers in a notebook (no readable text).
+Shot C: She compares the numbers with a simple body-shape illustration on a tablet (no readable UI) and nods, writing one word on her features card. [Style block]
+```
+**8.2 (المثال):**
+```
+Shot A: MARYAM_B, bare-faced by a window, holds a gold fabric then a silver fabric under her chin.
+Shot B: She drapes a peach scarf, then a grey scarf near her face; with peach her skin looks clearer and her eyes brighter.
+Shot C: She lays out a small capsule of fabrics: creamy beige, camel, peach, coral and turquoise. [Style block]
+```
+**8.3 (المثال):**
+```
+Shot A: NAWAL scrolls old photos (blurred, no readable UI) where she wears high round necklines.
+Shot B: She changes into a top with a high V-neck closed by a neutral inner layer, under her hijab.
+Shot C: Side-by-side mirror shots in daylight: with the V-neck her face and neck look longer. [Style block]
+```
+**8.4 (المثال):**
+```
+Shot A: AISHA in an abaya with a wide belt at the middle of the waist looks at the mirror, unsure.
+Shot B: She switches to a long open crepe abaya over a one-color navy outfit with a high V-neck.
+Shot C: Medium shot walking down a hallway: a long, flowing vertical line; she smiles with confidence. [Style block]
+```
+**8.5 (المثال):**
+```
+Shot A: ASMAA_C with her hijab styled high on top of the head; her long face looks longer.
+Shot B: She puts on an underscarf sitting slightly lower on the forehead, then wraps an olive cotton hijab with soft volume at the sides and no height on top.
+Shot C: She pins it with a safe-head pin away from the eyes and compares both styles in daylight. [Style block]
+```
+**8.6 (المثال):**
+```
+Shot A: HANAN tries several statement pieces at once over her navy abaya and peach hijab, then shakes her head.
+Shot B: She keeps only a long gold V-shaped necklace, adds a slim gold watch and a simple ring, and picks a camel bag and shoes.
+Shot C: Peach lipstick; she steps back one meter from the mirror and sees a calm, harmonious look. [Style block]
+```
+**8.7 (المثال):**
+```
+Shot A: HAJAR_B fills a printed look card at a desk (no readable text), glancing at her features card.
+Shot B: Quick cuts: soft contour on the jaw corners, rose blush, taupe eyes, dusty-rose lips with the bow defined; blue-grey abaya with a thin belt, lavender hijab in a soft oval frame, a small silver brooch.
+Shot C: She stands on a conference stage (blurred audience), poised and confident; the instructor LAYLA smiles from the side, closing the series. [Style block]
+```
