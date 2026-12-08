@@ -1,0 +1,31 @@
+---
+name: screen-tutorial-video-generator
+description: Create and script software, website, and app tutorial videos simulating an OBS screen recording with cursor movements, click highlights, zoom-ins, and step-by-step walkthroughs. Use when the user asks to create, script, or generate app tutorials, website walkthroughs, UI guides, or OBS-style screencast videos.
+---
+
+# Screen Tutorial Video Generator
+
+A specialized skill for scripting and generating software, website, and mobile/desktop app tutorial videos that simulate a professional OBS Studio screencast recording.
+
+## When to Use
+
+- Creating step-by-step walkthroughs for websites, web apps, SaaS tools, or desktop software.
+- Structuring tutorial scripts and video generation prompts with realistic mouse cursor movements, button clicks, UI zoom-ins, and picture-in-picture presenter framing.
+
+## Video Structure Framework
+
+1. **Outcome Preview (استعراض النتيجة):** Start by showing the final result or dashboard so the viewer knows what they will achieve.
+2. **Interface Orientation (التعريف بالواجهة):** Briefly highlight the main menus, toolbars, or workspace layout.
+3. **Step-by-Step Action Walkthrough (التطبيق العملي خطوة بخطوة):** Guide the viewer through exact clicks, inputs, and settings in strict chronological order.
+4. **Pro Tips & Common Mistakes (نصائح وتنبيهات):** Highlight keyboard shortcuts or settings that save time or prevent errors.
+5. **Wrap-Up (الخاتمة):** Confirm the completed task and suggest the next logical step.
+
+## Prompt Engineering Guidelines for Video Generation
+
+When generating videos using the video generation tool:
+
+- **Visual Style:** Crisp high-resolution desktop or mobile screen recording aesthetic, clean modern UI, subtle dark or light mode interface, OBS screencast presentation style.
+- **UI & Cursor Details:** Smooth mouse cursor gliding across the screen, glowing yellow or red click ripple effects, smooth digital zoom-in on specific buttons, dropdown menus, and input fields.
+- **Framing & Overlays:** Optional small rounded picture-in-picture webcam frame in the bottom corner, clean lower-third step badges (e.g., "Step 1", "Step 2").
+- **Aspect Ratio:** 16:9 widescreen for desktop software/websites, or 9:16 vertical for mobile app tutorials.
+- **Language:** Ensure UI text cues and narration match the requested language (e.g., Arabic).
