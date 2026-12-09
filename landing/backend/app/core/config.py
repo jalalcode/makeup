@@ -17,6 +17,7 @@ class Settings(BaseSettings):
     max_upload_mb: int = 5
     frontend_dist: Path = BASE_DIR.parent / "frontend" / "dist"
     seed_demo: bool = True
+    production: bool = False  # set PRODUCTION=true on the host: refuses default secrets
 
     @property
     def cors_list(self) -> list[str]:

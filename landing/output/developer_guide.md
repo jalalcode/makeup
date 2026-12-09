@@ -126,5 +126,7 @@ npm run build                             # ينتج dist/ الذي يقدّمه
 
 ## النشر (خيارات)
 
-- **خادم واحد (أي VPS أو Render/Railway):** أمر البناء `cd landing/frontend && npm ci && npm run build && cd ../backend && uv sync --frozen`، وأمر التشغيل `cd landing/backend && uv run uvicorn main:app --host 0.0.0.0 --port $PORT`. اربطي قرصًا دائمًا بمجلد `backend/` (أو استعملي PostgreSQL ومجلد رفع على القرص الدائم).
+- **Render (جاهز):** `render.yaml` في جذر المستودع يبني `landing/Dockerfile`. في الصورة: `PRODUCTION=true`، وقاعدة البيانات `/data/landing.db`، والصور في `/data/uploads`. الخادم يرفض البدء إن بقيت `ADMIN_PASSWORD` أو `SECRET_KEY` على القيم الافتراضية. الخطة المجانية بلا قرص، فالبيانات تُمسح عند كل نشر. للإنتاج: `plan: starter` مع كتلة `disk` على `/data`.
+- **Docker على أي خادم:** `docker build -t landing landing/` ثم `docker run -p 8000:8000 -e ADMIN_PASSWORD=… -e SECRET_KEY=… -v landing-data:/data landing`.
+- **بدون Docker (أي VPS أو Railway):** أمر البناء `cd landing/frontend && npm ci && npm run build && cd ../backend && uv sync --frozen`، وأمر التشغيل `cd landing/backend && uv run uvicorn main:app --host 0.0.0.0 --port $PORT`. اربطي قرصًا دائمًا بمجلد `backend/` (أو استعملي PostgreSQL ومجلد رفع على القرص الدائم).
 - لا تنشري بكلمة المرور الافتراضية: الخادم يعمل بها، لكنها معروفة.

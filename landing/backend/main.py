@@ -15,6 +15,10 @@ from app.services.seed import seed_demo
 
 @asynccontextmanager
 async def lifespan(_: FastAPI):
+    if settings.production and (
+        settings.admin_password in ("", "change-me") or settings.secret_key == "dev-secret-change-me"
+    ):
+        raise RuntimeError("Set ADMIN_PASSWORD and SECRET_KEY before running in production.")
     init_db()
     settings.upload_dir.mkdir(parents=True, exist_ok=True)
     if settings.seed_demo:

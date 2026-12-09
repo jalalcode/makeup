@@ -1,0 +1,30 @@
+# Render Blueprint for the landing pages (landing/). Render → New → Blueprint → pick this repo.
+services:
+  - type: web
+    name: sayidat-al-jamal
+    runtime: docker
+    dockerContext: ./landing
+    dockerfilePath: ./landing/Dockerfile
+    # free = no persistent disk: signups and uploaded images are lost on each restart/deploy.
+    # For real use switch to "starter" and uncomment the disk block below.
+    plan: free
+    region: frankfurt
+    branch: main
+    autoDeploy: true
+    healthCheckPath: /api/health
+    buildFilter:
+      paths:
+        - landing/**
+    envVars:
+      - key: ADMIN_PASSWORD
+        sync: false        # Render asks for it when you create the Blueprint
+      - key: SECRET_KEY
+        generateValue: true
+      - key: TOKEN_HOURS
+        value: "72"
+      - key: SEED_DEMO
+        value: "true"
+    # disk:
+    #   name: data
+    #   mountPath: /data
+    #   sizeGB: 1

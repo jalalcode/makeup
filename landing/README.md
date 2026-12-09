@@ -12,4 +12,6 @@ cd frontend && npm install && npm run dev          # http://localhost:5173  ·  
 
 الإنتاج: `cd frontend && npm run build` ثم `cd backend && uv run uvicorn main:app --host 0.0.0.0 --port 8000` (الخادم يقدّم الواجهة المبنية).
 
+النشر على Render: ملف `render.yaml` في جذر المستودع (الخطوات في دليل الاستعمال).
+
 التوثيق: [دليل المطور](output/developer_guide.md) · [دليل الاستعمال](output/user_manual.md)
