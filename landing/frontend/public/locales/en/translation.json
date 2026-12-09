@@ -1,0 +1,68 @@
+{
+  "langs": { "ar": "Arabic", "fr": "French", "en": "English" },
+  "common": {
+    "loading": "Loading…", "save": "Save", "saving": "Saving…", "edit": "Edit", "delete": "Delete", "add": "Add",
+    "remove": "Remove", "close": "Close", "back": "Back", "up": "Move up", "down": "Move down", "sending": "Sending…",
+    "uploading": "Uploading…", "choose_image": "Choose image"
+  },
+  "errors": {
+    "generic": "Something went wrong, please try again.", "network": "Cannot reach the server.", "not_found": "Not found.",
+    "unauthorized": "Session expired, please log in again.", "bad_password": "Wrong password.",
+    "validation": "Some fields are invalid", "slug_taken": "This link is already used by another page.",
+    "form_closed": "Enrollment is closed.", "bad_file_type": "File type not allowed (PNG, JPG, WEBP or GIF).",
+    "file_too_big": "File is too large."
+  },
+  "sections": {
+    "hero": "Hero", "video": "Intro video", "learn": "What you'll learn", "units": "Units",
+    "countdown": "Countdown", "pricing": "Pricing", "testimonials": "Testimonials", "faq": "FAQ", "form": "Signup form"
+  },
+  "stats": {
+    "view": "Visits", "lead": "Signups", "conversion": "Conversion", "whatsapp": "WhatsApp clicks", "pay": "Payment clicks",
+    "day": "Day", "daily_views": "Daily visits", "days": "{{n}} days", "table": "Table", "chart": "Chart", "all_time": "Totals since the page was created."
+  },
+  "landing": {
+    "unit": "Unit {{n}}", "whatsapp": "Chat with us on WhatsApp", "pay": "Complete payment",
+    "not_found": "This page does not exist.", "no_page": "No published page yet.",
+    "time": { "d": "days", "h": "hours", "m": "min", "s": "sec" },
+    "form": { "title": "Sign up now", "name": "Name", "phone": "Phone / WhatsApp", "city": "City", "email": "Email", "submit": "Send", "success": "Thank you! We received your request and will contact you soon." }
+  },
+  "admin": {
+    "title": "Landing pages", "logout": "Log out",
+    "nav": { "pages": "Pages", "leads": "Signups" },
+    "login": { "title": "Admin login", "password": "Password", "submit": "Log in" },
+    "pages": {
+      "title": "Landing pages", "new": "New page", "empty": "No pages yet.", "published": "Published", "draft": "Draft",
+      "duplicate": "Duplicate", "confirm_delete": "Delete the page \"{{name}}\" with its signups and stats? This cannot be undone."
+    },
+    "new": {
+      "title": "New landing page", "name": "Internal name", "slug": "Link", "slug_help": "Lowercase letters, digits and hyphens only, e.g. ramadan-offer.",
+      "template": "Start from", "template_course": "Course content (ready to edit)", "template_blank": "Blank page",
+      "langs": "Languages", "create": "Create"
+    },
+    "editor": {
+      "tabs": { "content": "Content", "sections": "Sections", "settings": "Settings", "stats": "Stats" },
+      "saved": "Saved", "open": "Open page", "preview": "Preview", "published": "Published (visible to visitors)",
+      "default_lang": "Default language", "general": "General", "look": "Look and media", "color": "Main color",
+      "hero_image": "Hero image", "video_url": "Video link (YouTube or mp4 file)", "countdown_end": "Offer end date (countdown)",
+      "cta": "Signup button", "form_enabled": "Signup form on", "whatsapp_number": "WhatsApp number (international format)",
+      "payment_url": "External payment link",
+      "cta_hint": "The hero button goes to the form when it is on, otherwise to the payment link, otherwise to WhatsApp. The pricing button opens the payment link when there is one.",
+      "sections_hint": "Reorder with the arrows and hide what you don't need. A section with nothing to show (video without link, expired countdown) hides itself.",
+      "video_hint": "The video link itself is set in the Settings tab.", "countdown_hint": "The end date is set in Settings; the countdown disappears after it.",
+      "testimonials_hint": "Use real reviews only, with their authors' permission.", "extra": "WhatsApp and search engines",
+      "preview_form_off": "The form is disabled in preview.", "draft_banner": "Draft: this page is not published; you see it because you are logged in."
+    },
+    "fields": {
+      "badge": "Badge", "headline": "Headline", "subheadline": "Description", "cta_label": "Button text", "title": "Title", "text": "Text",
+      "price": "Price", "old_price": "Old price", "currency": "Currency", "features": "Features", "note": "Note",
+      "name": "Name", "city": "City", "question": "Question", "answer": "Answer",
+      "whatsapp_message": "Prefilled WhatsApp message", "seo_title": "Search title", "seo_description": "Search description"
+    },
+    "leads": {
+      "title": "Signups", "filter": "Filter by page", "all_pages": "All pages", "empty": "No signups yet.",
+      "confirm_delete": "Delete this signup?",
+      "col": { "date": "Date", "name": "Name", "phone": "Phone", "city": "City", "email": "Email", "page": "Page", "lang": "Language", "status": "Status" },
+      "status": { "new": "New", "contacted": "Contacted", "paid": "Paid", "cancelled": "Cancelled" }
+    }
+  }
+}
