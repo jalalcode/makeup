@@ -51,7 +51,7 @@ export default function LandingPage({ page, lang, onLang, preview = false }) {
 
   const render = {
     hero: () => <Hero c={c.hero} s={s} onCta={primaryCta} />,
-    video: () => <Video c={c.video} s={s} />,
+    video: () => <Video c={c.video} />,
     learn: () => <Learn c={c.learn} />,
     units: () => <Units c={c.units} t={t} />,
     countdown: () => <Countdown c={c.countdown} s={s} t={t} />,

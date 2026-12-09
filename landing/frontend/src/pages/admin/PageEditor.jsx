@@ -36,13 +36,13 @@ function Accordion({ title, children, defaultOpen }) {
   )
 }
 
-function ContentEditor({ c, onChange, order, lang }) {
+function ContentEditor({ c, onChange, order, lang, settings }) {
   const { t } = useTranslation()
   const f = (path) => ({ value: path.split('.').reduce((o, k) => o[k], c), onChange: (v) => onChange(set(c, path, v)), dir: dirOf(lang) })
   const L = (k) => t(`admin.fields.${k}`)
   const blocks = {
     hero: <><Text label={L('badge')} {...f('hero.badge')} /><Text label={L('headline')} {...f('hero.headline')} /><Text label={L('subheadline')} multiline {...f('hero.subheadline')} /><Text label={L('cta_label')} {...f('hero.cta_label')} /></>,
-    video: <><Text label={L('title')} {...f('video.title')} /><Text label={L('text')} {...f('video.text')} /><p className="text-xs text-muted">{t('admin.editor.video_hint')}</p></>,
+    video: <><Text label={t('admin.editor.video_url')} {...f('video.url')} dir="ltr" placeholder="https://youtu.be/…" /><p className="text-xs text-muted">{t('admin.editor.video_hint')}</p><Text label={L('title')} {...f('video.title')} /><Text label={L('text')} {...f('video.text')} /></>,
     learn: <><Text label={L('title')} {...f('learn.title')} />
       <ListEditor items={c.learn.items} empty="" onChange={(v) => onChange(set(c, 'learn.items', v))}
         renderItem={(item, setItem) => <input className="input" dir={dirOf(lang)} value={item} onChange={(e) => setItem(e.target.value)} />} /></>,
@@ -67,7 +67,13 @@ function ContentEditor({ c, onChange, order, lang }) {
       <ListEditor items={c.faq.items} empty={{ q: '', a: '' }} onChange={(v) => onChange(set(c, 'faq.items', v))}
         renderItem={(x, setX) => <><input className="input font-semibold" dir={dirOf(lang)} placeholder={L('question')} value={x.q} onChange={(e) => setX({ ...x, q: e.target.value })} />
           <textarea className="input" rows={2} dir={dirOf(lang)} placeholder={L('answer')} value={x.a} onChange={(e) => setX({ ...x, a: e.target.value })} /></>} /></>,
-    form: <><Text label={L('title')} {...f('form.title')} /><Text label={L('text')} multiline {...f('form.text')} /></>,
+    form: <><Text label={L('title')} {...f('form.title')} /><Text label={L('text')} multiline {...f('form.text')} />
+      {settings.form_mode === 'gift' && (
+        <div className="rounded-xl bg-brand-soft p-3">
+          <ImageField kind="pdf" label={t('admin.editor.gift_file')} value={c.gift_file} onChange={(v) => onChange(set(c, 'gift_file', v))} />
+          <p className="mt-2 text-xs text-muted">{t('admin.editor.gift_hint')}</p>
+        </div>
+      )}</>,
   }
   return (
     <div className="space-y-3">
@@ -132,7 +138,6 @@ function SettingsEditor({ d, setD }) {
         <h3 className="font-bold">{t('admin.editor.look')}</h3>
         <label className="flex items-center gap-3"><input type="color" value={s.primary_color} onChange={(e) => setS('primary_color', e.target.value)} className="h-10 w-14 rounded" /><span className="text-sm font-semibold">{t('admin.editor.color')}</span></label>
         <ImageField label={t('admin.editor.hero_image')} value={s.hero_image} onChange={(v) => setS('hero_image', v)} />
-        <Text label={t('admin.editor.video_url')} dir="ltr" placeholder="https://youtu.be/…" value={s.video_url} onChange={(v) => setS('video_url', v)} />
         <label className="block"><span className="label">{t('admin.editor.countdown_end')}</span>
           <input type="datetime-local" className="input" value={toLocalInput(s.countdown_end)} onChange={(e) => setS('countdown_end', e.target.value ? new Date(e.target.value).toISOString() : null)} />
         </label>
@@ -146,12 +151,7 @@ function SettingsEditor({ d, setD }) {
             <option value="gift">{t('admin.editor.form_mode_gift')}</option>
           </select>
         </label>
-        {s.form_mode === 'gift' && (
-          <div className="rounded-xl bg-brand-soft p-3">
-            <ImageField kind="pdf" label={t('admin.editor.gift_file')} value={s.gift_file} onChange={(v) => setS('gift_file', v)} />
-            <p className="mt-2 text-xs text-muted">{t('admin.editor.gift_hint')}</p>
-          </div>
-        )}
+        {s.form_mode === 'gift' && <p className="rounded-lg bg-brand-soft p-2 text-xs">{t('admin.editor.gift_where')}</p>}
         <Text label={t('admin.editor.whatsapp_number')} dir="ltr" placeholder="2126XXXXXXXX" value={s.whatsapp_number} onChange={(v) => setS('whatsapp_number', v)} />
         <Text label={t('admin.editor.payment_url')} dir="ltr" placeholder="https://…" value={s.payment_url} onChange={(v) => setS('payment_url', v)} />
         <p className="text-xs text-muted">{t('admin.editor.cta_hint')}</p>
@@ -212,7 +212,7 @@ export default function PageEditor() {
               <div className="mb-3 flex gap-2">
                 {d.langs.map((l) => <button key={l} onClick={() => setLang(l)} className={`rounded-full px-4 py-1.5 text-sm font-semibold ${curLang === l ? 'bg-ink text-white' : 'bg-white'}`}>{t(`langs.${l}`)}</button>)}
               </div>
-              <ContentEditor key={curLang} lang={curLang} c={d.content[curLang]} order={d.settings.sections}
+              <ContentEditor key={curLang} lang={curLang} c={d.content[curLang]} order={d.settings.sections} settings={d.settings}
                 onChange={(c) => setD({ ...d, content: { ...d.content, [curLang]: c } })} />
             </>
           )}

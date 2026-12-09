@@ -11,7 +11,8 @@
 | زر التسجيل | نموذج يُحفظ في الأدمين + واتساب + رابط دفع خارجي، كلها اختيارية لكل صفحة | طلب صاحبة المشروع |
 | الأقسام | الواجهة، فيديو، ماذا ستتعلمين، الوحدات، عدّاد، السعر، الآراء، الأسئلة، النموذج؛ قابلة للترتيب والإخفاء | — |
 | الإحصاءات | جدول `event` (view/whatsapp/pay/lead) مع حقل `day` للتجميع اليومي | بسيط ولا يحتاج خدمة خارجية |
-| الهدية مقابل البريد | `settings.form_mode = "gift"`، والبريد إلزامي، والرد على `POST /leads` يعيد `download_url`. لا يظهر `gift_file` في `GET /api/public/pages/{slug}` | الملف يُعطى بعد إرسال البريد فقط |
+| الهدية مقابل البريد | `settings.form_mode = "gift"`، والبريد إلزامي، والرد على `POST /leads` يعيد `download_url` من `content[lang].gift_file` (وإلا ملف اللغة الافتراضية). لا يظهر `gift_file` في `GET /api/public/pages/{slug}` | الملف يُعطى بعد إرسال البريد فقط |
+| الفيديو والـ PDF لكل لغة | `content[lang].video.url` و`content[lang].gift_file`. الحقلان القديمان `settings.video_url` و`settings.gift_file` يُقرآن كقيمة افتراضية للصفحات القديمة (`services/pages._content`)، ويُفرَّغان عند أول حفظ | فيديو وملف مختلف لكل لغة |
 | النشر | FastAPI يقدّم ملفات `frontend/dist` وواجهة الـ API من خادم واحد | عملية نشر واحدة |
 
 ملاحظات:
@@ -101,7 +102,8 @@ npm run build                             # ينتج dist/ الذي يقدّمه
   - ينتج `landing/backend/app/static/gifts/dalil-malamihi.pdf` وصورة الغلاف `dalil-malamihi-cover.jpg`، ويقدّمهما الخادم تحت `/gifts/`.
   - بدون `--url` تقول الصفحة الأخيرة «الرابط في البايو». مع `--url` تصبح زرًا قابلًا للنقر نحو صفحة الدورة.
   - يحذّر إن طال محتوى صفحة عن حدود A4.
-- **قالب الصفحة:** `template="gift"` في `services/templates.py`. يضبط `form_mode` و`gift_file` و`hero_image`، ويفعّل أقسام hero وlearn وform وfaq فقط.
+- **قالب الصفحة:** `template="gift"` في `services/templates.py`. يضبط `form_mode` و`hero_image`، ويضع `gift_file` في محتوى كل لغة، ويفعّل أقسام hero وlearn وform وfaq فقط.
+- **الرابط الحالي داخل الدليل:** `https://sayidat-al-jamal.onrender.com/sayidat-al-jamal`. أعيدي البناء بـ `--url` إن تغيّر النطاق.
 - **التتبع:** حدث `download` في جدول `event`.
 
 ## نقاط التدخل اليدوي

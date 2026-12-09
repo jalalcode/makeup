@@ -138,7 +138,7 @@
       "look": "Apparence et médias",
       "color": "Couleur principale",
       "hero_image": "Image d'en-tête",
-      "video_url": "Lien vidéo (YouTube ou fichier mp4)",
+      "video_url": "Lien vidéo pour cette langue (YouTube ou mp4)",
       "countdown_end": "Fin de l'offre (compte à rebours)",
       "cta": "Bouton d'inscription",
       "form_enabled": "Formulaire activé",
@@ -146,7 +146,7 @@
       "payment_url": "Lien de paiement externe",
       "cta_hint": "Le bouton principal mène au formulaire s'il est activé, sinon au paiement, sinon à WhatsApp. Le bouton du prix ouvre le lien de paiement s'il existe.",
       "sections_hint": "Réordonnez avec les flèches et masquez ce qui est inutile. Une section sans contenu (vidéo sans lien, offre expirée) est masquée automatiquement.",
-      "video_hint": "Le lien de la vidéo se règle dans l'onglet Réglages.",
+      "video_hint": "Un lien vidéo propre à cette langue (YouTube ou mp4). Vide : la section vidéo est masquée dans cette langue.",
       "countdown_hint": "La date de fin se règle dans Réglages ; le compteur disparaît ensuite.",
       "testimonials_hint": "N'utilisez que de vrais avis, avec l'accord de leurs autrices.",
       "extra": "WhatsApp et référencement",
@@ -155,8 +155,9 @@
       "form_mode": "Type de formulaire",
       "form_mode_signup": "Inscription : nom et téléphone",
       "form_mode_gift": "Cadeau : nom et e-mail, puis téléchargement",
-      "gift_file": "Fichier offert (PDF)",
-      "gift_hint": "Le bouton de téléchargement n'apparaît qu'après l'envoi de l'e-mail. Guide fourni : /gifts/dalil-malamihi.pdf"
+      "gift_file": "PDF pour cette langue",
+      "gift_hint": "Le PDF de cette langue. Vide : la visiteuse reçoit le fichier de la langue par défaut. Le lien n'apparaît qu'après l'envoi de l'e-mail.",
+      "gift_where": "Le PDF se règle pour chaque langue dans l'onglet « Contenu », section « Formulaire d'inscription »."
     },
     "fields": {
       "badge": "Badge",

@@ -10,6 +10,22 @@ from app.schemas import LangContent, PageCreate, PageSettings, PageUpdate
 from app.services.templates import starter_content, starter_settings
 
 
+def _content(p: Page, lang: str) -> dict:
+    """Content of one language; pages saved before per-language video/PDF inherit the old shared values."""
+    c = LangContent.model_validate((p.content or {}).get(lang, {}))
+    s = p.settings or {}
+    if not c.video.url and s.get("video_url"):
+        c.video.url = s["video_url"]
+    if not c.gift_file and s.get("gift_file"):
+        c.gift_file = s["gift_file"]
+    return c.model_dump(mode="json")
+
+
+def gift_for(p: Page, lang: str) -> str:
+    """File to hand out after the gift form: the visitor's language, else the default language."""
+    return _content(p, lang)["gift_file"] or _content(p, p.default_lang)["gift_file"]
+
+
 def page_out(p: Page) -> dict:
     return {
         "id": p.id,
@@ -19,7 +35,7 @@ def page_out(p: Page) -> dict:
         "default_lang": p.default_lang,
         "langs": p.langs,
         "settings": PageSettings.model_validate(p.settings or {}).model_dump(mode="json"),
-        "content": {lang: LangContent.model_validate((p.content or {}).get(lang, {})).model_dump(mode="json") for lang in p.langs},
+        "content": {lang: _content(p, lang) for lang in p.langs},
         "created_at": p.created_at.isoformat(),
         "updated_at": p.updated_at.isoformat(),
     }
@@ -67,7 +83,8 @@ def update(db: Session, page: Page, data: PageUpdate) -> Page:
         content[lang] = data.content.get(lang, LangContent()).model_dump(mode="json")
     page.name, page.slug, page.published = data.name, data.slug, data.published
     page.langs, page.default_lang = data.langs, data.default_lang
-    page.settings = data.settings.model_dump(mode="json")
+    # video and PDF now live in each language's content; drop the old shared values
+    page.settings = data.settings.model_dump(mode="json") | {"video_url": "", "gift_file": ""}
     page.content = content
     page.updated_at = now()
     db.add(page)

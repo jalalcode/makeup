@@ -10,7 +10,7 @@ export function visibleSections(page, c) {
   const s = page.settings
   const has = {
     hero: true,
-    video: !!s.video_url,
+    video: !!c.video.url,
     learn: c.learn.items.length > 0,
     units: c.units.items.length > 0,
     countdown: !!s.countdown_end && new Date(s.countdown_end) > new Date(),

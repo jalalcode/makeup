@@ -72,6 +72,26 @@ class Simple(BaseModel):
     text: str = ""
 
 
+def _http(v: str) -> str:
+    if v and not v.startswith(("https://", "http://")):
+        raise ValueError("must be a http(s) link")
+    return v
+
+
+def _local_or_http(v: str) -> str:
+    if v and not v.startswith(("/uploads/", "/gifts/", "https://", "http://")):
+        raise ValueError("must be an uploaded file or a http(s) link")
+    return v
+
+
+class Video(BaseModel):
+    title: str = ""
+    text: str = ""
+    url: str = ""  # YouTube link or direct .mp4, per language
+
+    _url = field_validator("url")(_http)
+
+
 class Seo(BaseModel):
     title: str = ""
     description: str = ""
@@ -79,7 +99,7 @@ class Seo(BaseModel):
 
 class LangContent(BaseModel):
     hero: Hero = Hero()
-    video: Simple = Simple()
+    video: Video = Video()
     learn: TitledList = TitledList()
     units: Units = Units()
     countdown: Simple = Simple()
@@ -88,7 +108,10 @@ class LangContent(BaseModel):
     faq: Faqs = Faqs()
     form: Simple = Simple()  # title + text (success message lives in translations)
     whatsapp_message: str = ""
+    gift_file: str = ""  # PDF given after the gift form, per language (never sent to visitors before the form)
     seo: Seo = Seo()
+
+    _gift = field_validator("gift_file")(_local_or_http)
 
 
 # ---------- page settings (language-independent) ----------
@@ -111,11 +134,11 @@ def default_sections() -> list[Section]:
 class PageSettings(BaseModel):
     primary_color: str = "#b8336a"
     hero_image: str = ""
-    video_url: str = ""  # YouTube link or direct .mp4
+    video_url: str = ""  # legacy: one video for all languages; now per language in content.video.url
     countdown_end: datetime | None = None
     form_enabled: bool = True
     form_mode: str = "signup"
-    gift_file: str = ""  # file delivered after the gift form, e.g. /gifts/dalil-malamihi.pdf or an upload
+    gift_file: str = ""  # legacy: one file for all languages; now per language in content.gift_file
     whatsapp_number: str = ""  # international format, digits only, e.g. 2126XXXXXXXX
     payment_url: str = ""
     sections: list[Section] = Field(default_factory=default_sections)
@@ -132,12 +155,7 @@ class PageSettings(BaseModel):
     def digits(cls, v: str) -> str:
         return re.sub(r"\D", "", v)
 
-    @field_validator("payment_url", "video_url")
-    @classmethod
-    def http_only(cls, v: str) -> str:
-        if v and not v.startswith(("https://", "http://")):
-            raise ValueError("must be a http(s) link")
-        return v
+    _http = field_validator("payment_url", "video_url")(_http)
 
     @field_validator("form_mode")
     @classmethod
@@ -146,12 +164,7 @@ class PageSettings(BaseModel):
             raise ValueError("bad form mode")
         return v
 
-    @field_validator("gift_file", "hero_image")
-    @classmethod
-    def local_or_http(cls, v: str) -> str:
-        if v and not v.startswith(("/uploads/", "/gifts/", "https://", "http://")):
-            raise ValueError("must be an uploaded file or a http(s) link")
-        return v
+    _local = field_validator("gift_file", "hero_image")(_local_or_http)
 
     @field_validator("sections")
     @classmethod

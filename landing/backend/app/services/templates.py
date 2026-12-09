@@ -237,13 +237,19 @@ GIFT_SECTIONS = ("hero", "learn", "form", "faq")
 
 def starter_content(template: str, langs: list[str]) -> dict[str, dict]:
     src_map = {"course": COURSE, "gift": GIFT}.get(template, {})
-    return {lang: LangContent.model_validate(src_map.get(lang, {})).model_dump(mode="json") for lang in langs}
+    out = {}
+    for lang in langs:
+        c = LangContent.model_validate(src_map.get(lang, {}))
+        if template == "gift":
+            c.gift_file = GIFT_FILE  # Arabic guide for every language until a translated PDF is uploaded
+        out[lang] = c.model_dump(mode="json")
+    return out
 
 
 def starter_settings(template: str) -> dict:
     s = PageSettings()
     if template == "gift":
-        s.form_mode, s.gift_file, s.hero_image = "gift", GIFT_FILE, GIFT_COVER
+        s.form_mode, s.hero_image = "gift", GIFT_COVER
         s.sections = [Section(key=k) for k in GIFT_SECTIONS] + [Section(key=k, enabled=False) for k in SECTION_KEYS if k not in GIFT_SECTIONS]
     return s.model_dump(mode="json")
 

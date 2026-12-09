@@ -48,8 +48,8 @@ export function Hero({ c, s, onCta }) {
   )
 }
 
-export function Video({ c, s }) {
-  const yt = youtubeId(s.video_url)
+export function Video({ c }) {
+  const yt = youtubeId(c.url)
   return (
     <Wrap id="video">
       {c.title && <H2>{c.title}</H2>}
@@ -58,7 +58,7 @@ export function Video({ c, s }) {
           <iframe className="aspect-video w-full" src={`https://www.youtube-nocookie.com/embed/${yt}`} title={c.title || 'video'}
             allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowFullScreen />
         ) : (
-          <video className="aspect-video w-full" src={s.video_url} controls preload="metadata" />
+          <video className="aspect-video w-full" src={c.url} controls preload="metadata" />
         )}
       </div>
       {c.text && <p className="mt-4 text-center text-muted">{c.text}</p>}

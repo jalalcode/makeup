@@ -29,7 +29,10 @@ def default_page(db: Session = Depends(get_session)):
 def get_page(slug: str, db: Session = Depends(get_session), authorization: str | None = Header(default=None)):
     data = pages.page_out(_published(db, slug, authorization))
     data.pop("created_at"), data.pop("updated_at")
-    data["settings"].pop("gift_file")  # handed out only after the form is sent
+    # the PDF is handed out only after the form is sent
+    data["settings"].pop("gift_file")
+    for c in data["content"].values():
+        c.pop("gift_file")
     return ok(data)
 
 
@@ -46,7 +49,8 @@ def lead(slug: str, body: LeadIn, db: Session = Depends(get_session)):
     page = _published(db, slug)
     if not page.settings.get("form_enabled", True):
         raise fail("errors.form_closed", status_code=403)
-    leads.create(db, page, body)
-    s = page.settings or {}
-    gift = s.get("gift_file") if s.get("form_mode") == "gift" else None
+    lead = leads.create(db, page, body)
+    gift = None
+    if (page.settings or {}).get("form_mode") == "gift":
+        gift = pages.gift_for(page, lead.lang if lead else body.lang if body.lang in page.langs else page.default_lang)
     return ok({"download_url": gift or None}, "lead.saved")

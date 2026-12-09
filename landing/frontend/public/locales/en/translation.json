@@ -138,7 +138,7 @@
       "look": "Look and media",
       "color": "Main color",
       "hero_image": "Hero image",
-      "video_url": "Video link (YouTube or mp4 file)",
+      "video_url": "Video link for this language (YouTube or mp4)",
       "countdown_end": "Offer end date (countdown)",
       "cta": "Signup button",
       "form_enabled": "Signup form on",
@@ -146,7 +146,7 @@
       "payment_url": "External payment link",
       "cta_hint": "The hero button goes to the form when it is on, otherwise to the payment link, otherwise to WhatsApp. The pricing button opens the payment link when there is one.",
       "sections_hint": "Reorder with the arrows and hide what you don't need. A section with nothing to show (video without link, expired countdown) hides itself.",
-      "video_hint": "The video link itself is set in the Settings tab.",
+      "video_hint": "A video link for this language (YouTube or mp4). Leave it empty to hide the video section in this language.",
       "countdown_hint": "The end date is set in Settings; the countdown disappears after it.",
       "testimonials_hint": "Use real reviews only, with their authors' permission.",
       "extra": "WhatsApp and search engines",
@@ -155,8 +155,9 @@
       "form_mode": "Form type",
       "form_mode_signup": "Signup: name and phone",
       "form_mode_gift": "Gift: name and email, then a download",
-      "gift_file": "Free file (PDF)",
-      "gift_hint": "The download button appears only after the visitor sends her email. Bundled guide: /gifts/dalil-malamihi.pdf"
+      "gift_file": "PDF for this language",
+      "gift_hint": "This language's PDF. If empty, visitors get the default language's file. The link appears only after the email is sent.",
+      "gift_where": "The PDF is set per language in the Content tab, inside the Signup form section."
     },
     "fields": {
       "badge": "Badge",
