@@ -11,18 +11,18 @@ export default function StatsPanel({ pageId }) {
   const { data, isLoading } = useStats(pageId, days)
   if (isLoading || !data) return <p className="text-muted">{t('common.loading')}</p>
 
-  const tot = { view: 0, lead: 0, whatsapp: 0, pay: 0, ...data.totals }
+  const tot = { view: 0, lead: 0, whatsapp: 0, pay: 0, download: 0, ...data.totals }
   const conv = tot.view ? ((tot.lead / tot.view) * 100).toFixed(1) : '0'
   const max = Math.max(1, ...data.daily.map((d) => d.view))
   const fmtDay = new Intl.DateTimeFormat(i18n.resolvedLanguage, { day: 'numeric', month: 'short' })
   const W = 720, H = 200, gap = 2, bw = W / data.daily.length
 
   const tiles = [
-    ['view', tot.view], ['lead', tot.lead], ['conversion', `${conv}%`], ['whatsapp', tot.whatsapp], ['pay', tot.pay],
+    ['view', tot.view], ['lead', tot.lead], ['conversion', `${conv}%`], ['download', tot.download], ['whatsapp', tot.whatsapp], ['pay', tot.pay],
   ]
   return (
     <div className="space-y-5">
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-5">
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
         {tiles.map(([k, v]) => (
           <div key={k} className="card p-4">
             <div className="text-xs font-semibold text-muted">{t(`stats.${k}`)}</div>
@@ -45,9 +45,9 @@ export default function StatsPanel({ pageId }) {
         {table ? (
           <div className="max-h-72 overflow-auto">
             <table className="w-full text-sm">
-              <thead className="text-xs text-muted"><tr>{['day', 'view', 'lead', 'whatsapp', 'pay'].map((k) => <th key={k} className="p-2 text-start">{t(`stats.${k}`)}</th>)}</tr></thead>
+              <thead className="text-xs text-muted"><tr>{['day', 'view', 'lead', 'download', 'whatsapp', 'pay'].map((k) => <th key={k} className="p-2 text-start">{t(`stats.${k}`)}</th>)}</tr></thead>
               <tbody>{[...data.daily].reverse().map((d) => (
-                <tr key={d.day} className="border-t border-black/5 tabular-nums"><td className="p-2">{fmtDay.format(new Date(d.day))}</td><td className="p-2">{d.view}</td><td className="p-2">{d.lead}</td><td className="p-2">{d.whatsapp}</td><td className="p-2">{d.pay}</td></tr>
+                <tr key={d.day} className="border-t border-black/5 tabular-nums"><td className="p-2">{fmtDay.format(new Date(d.day))}</td><td className="p-2">{d.view}</td><td className="p-2">{d.lead}</td><td className="p-2">{d.download}</td><td className="p-2">{d.whatsapp}</td><td className="p-2">{d.pay}</td></tr>
               ))}</tbody>
             </table>
           </div>

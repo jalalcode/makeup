@@ -9,6 +9,8 @@ LANGS = ("ar", "fr", "en")
 SECTION_KEYS = ("hero", "video", "learn", "units", "countdown", "pricing", "testimonials", "faq", "form")
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 LEAD_STATUSES = ("new", "contacted", "paid", "cancelled")
+FORM_MODES = ("signup", "gift")  # signup: name + phone; gift: name + email, then a file download
+TEMPLATES = ("course", "gift", "blank")
 
 
 # ---------- page content (one per language) ----------
@@ -112,6 +114,8 @@ class PageSettings(BaseModel):
     video_url: str = ""  # YouTube link or direct .mp4
     countdown_end: datetime | None = None
     form_enabled: bool = True
+    form_mode: str = "signup"
+    gift_file: str = ""  # file delivered after the gift form, e.g. /gifts/dalil-malamihi.pdf or an upload
     whatsapp_number: str = ""  # international format, digits only, e.g. 2126XXXXXXXX
     payment_url: str = ""
     sections: list[Section] = Field(default_factory=default_sections)
@@ -135,6 +139,20 @@ class PageSettings(BaseModel):
             raise ValueError("must be a http(s) link")
         return v
 
+    @field_validator("form_mode")
+    @classmethod
+    def mode_ok(cls, v: str) -> str:
+        if v not in FORM_MODES:
+            raise ValueError("bad form mode")
+        return v
+
+    @field_validator("gift_file", "hero_image")
+    @classmethod
+    def local_or_http(cls, v: str) -> str:
+        if v and not v.startswith(("/uploads/", "/gifts/", "https://", "http://")):
+            raise ValueError("must be an uploaded file or a http(s) link")
+        return v
+
     @field_validator("sections")
     @classmethod
     def complete(cls, v: list[Section]) -> list[Section]:
@@ -150,7 +168,7 @@ class PageSettings(BaseModel):
 # ---------- requests ----------
 def _check_slug(v: str) -> str:
     v = v.strip().lower()
-    if not SLUG_RE.fullmatch(v) or len(v) > 60 or v in {"admin", "api", "uploads", "assets"}:
+    if not SLUG_RE.fullmatch(v) or len(v) > 60 or v in {"admin", "api", "uploads", "assets", "gifts"}:
         raise ValueError("bad slug")
     return v
 
@@ -169,8 +187,15 @@ class LoginIn(BaseModel):
 class PageCreate(BaseModel):
     name: str = Field(min_length=1, max_length=120)
     slug: str
-    template: str = "course"  # course | blank
+    template: str = "course"  # course | gift | blank
     langs: list[str] = list(LANGS)
+
+    @field_validator("template")
+    @classmethod
+    def template_ok(cls, v: str) -> str:
+        if v not in TEMPLATES:
+            raise ValueError("bad template")
+        return v
 
     _slug = field_validator("slug")(_check_slug)
     _langs = field_validator("langs")(_check_langs)
@@ -196,14 +221,14 @@ class EventIn(BaseModel):
     @field_validator("kind")
     @classmethod
     def kind_ok(cls, v: str) -> str:
-        if v not in ("view", "whatsapp", "pay"):
+        if v not in ("view", "whatsapp", "pay", "download"):
             raise ValueError("bad kind")
         return v
 
 
 class LeadIn(BaseModel):
     name: str = Field(min_length=2, max_length=100)
-    phone: str = Field(min_length=6, max_length=30)
+    phone: str = Field(default="", max_length=30)  # required in signup mode (checked in services.leads)
     email: str = Field(default="", max_length=120)
     city: str = Field(default="", max_length=80)
     lang: str = "ar"
@@ -212,7 +237,7 @@ class LeadIn(BaseModel):
     @field_validator("phone")
     @classmethod
     def phone_ok(cls, v: str) -> str:
-        if not re.fullmatch(r"\+?[0-9 ()\-]{6,30}", v.strip()):
+        if v.strip() and not re.fullmatch(r"\+?[0-9 ()\-]{6,30}", v.strip()):
             raise ValueError("bad phone")
         return v.strip()
 

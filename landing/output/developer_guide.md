@@ -11,6 +11,7 @@
 | زر التسجيل | نموذج يُحفظ في الأدمين + واتساب + رابط دفع خارجي، كلها اختيارية لكل صفحة | طلب صاحبة المشروع |
 | الأقسام | الواجهة، فيديو، ماذا ستتعلمين، الوحدات، عدّاد، السعر، الآراء، الأسئلة، النموذج؛ قابلة للترتيب والإخفاء | — |
 | الإحصاءات | جدول `event` (view/whatsapp/pay/lead) مع حقل `day` للتجميع اليومي | بسيط ولا يحتاج خدمة خارجية |
+| الهدية مقابل البريد | `settings.form_mode = "gift"`، والبريد إلزامي، والرد على `POST /leads` يعيد `download_url`. لا يظهر `gift_file` في `GET /api/public/pages/{slug}` | الملف يُعطى بعد إرسال البريد فقط |
 | النشر | FastAPI يقدّم ملفات `frontend/dist` وواجهة الـ API من خادم واحد | عملية نشر واحدة |
 
 ملاحظات:
@@ -68,7 +69,7 @@ npm run build                             # ينتج dist/ الذي يقدّمه
 | `TOKEN_HOURS` | مدة صلاحية الدخول | 72 |
 | `DATABASE_URL` | قاعدة البيانات | `sqlite:///backend/landing.db` |
 | `CORS_ORIGINS` | أصول مسموح لها أثناء التطوير | `http://localhost:5173` |
-| `UPLOAD_DIR` / `MAX_UPLOAD_MB` | مجلد الصور وحدّ الحجم | `backend/uploads` / 5 |
+| `UPLOAD_DIR` / `MAX_UPLOAD_MB` | مجلد الملفات المرفوعة (صور وPDF) وحدّ الحجم | `backend/uploads` / 10 |
 | `FRONTEND_DIST` | مجلد الواجهة المبنية | `frontend/dist` |
 | `SEED_DEMO` | إنشاء صفحة مثال عند أول تشغيل | `true` |
 
@@ -93,6 +94,16 @@ npm run build                             # ينتج dist/ الذي يقدّمه
 | `src/pages/admin/PageEditor.jsx` | `PageEditor` | تبويبات المحتوى/الأقسام/الإعدادات/الإحصاءات + معاينة حية | — | JSX |
 | `src/components/admin/StatsPanel.jsx` | `StatsPanel` | بطاقات أرقام + رسم الزيارات اليومية + جدول | pageId | JSX |
 
+## الدليل المجاني (Lead magnet)
+
+- **المصدر:** `tools/lead_magnet/build.mjs`. محتواه مأخوذ من الدروس 2.1–2.4 و4.2 و4.4 و6.3، والرسوم من `images/`، والخط Tajawal (رخصة OFL) في `tools/lead_magnet/fonts/`.
+- **إعادة البناء:** `NODE_PATH=$(npm root -g) node tools/lead_magnet/build.mjs [--url https://…]`. يحتاج Playwright وChromium.
+  - ينتج `landing/backend/app/static/gifts/dalil-malamihi.pdf` وصورة الغلاف `dalil-malamihi-cover.jpg`، ويقدّمهما الخادم تحت `/gifts/`.
+  - بدون `--url` تقول الصفحة الأخيرة «الرابط في البايو». مع `--url` تصبح زرًا قابلًا للنقر نحو صفحة الدورة.
+  - يحذّر إن طال محتوى صفحة عن حدود A4.
+- **قالب الصفحة:** `template="gift"` في `services/templates.py`. يضبط `form_mode` و`gift_file` و`hero_image`، ويفعّل أقسام hero وlearn وform وfaq فقط.
+- **التتبع:** حدث `download` في جدول `event`.
+
 ## نقاط التدخل اليدوي
 
 | ماذا | أين بالضبط | متى | مثال |
@@ -104,6 +115,8 @@ npm run build                             # ينتج dist/ الذي يقدّمه
 | السعر وآراء المتعلّمات | محتوى الصفحة من الأدمين | قبل نشر أي صفحة | قالب الدورة يضع 299 درهمًا وآراء مثال يجب استبدالها |
 | محتوى قالب الدورة | `app/services/templates.py` → `COURSE` | عند تغيير محتوى الدورة | — |
 | إضافة لون/خط | `frontend/src/index.css` (`@theme`) و`index.html` (Google Fonts) | تغيير الهوية | — |
+| رابط الدورة داخل الدليل | `node tools/lead_magnet/build.mjs --url …` | بعد معرفة الرابط النهائي للموقع | `--url https://sayidat-al-jamal.onrender.com/sayidat-al-jamal` |
+| إرسال الدليل بالبريد تلقائيًا | غير موجود: التحميل فوري في الصفحة | إن أردتِ تسلسل رسائل | تصدير CSV إلى Mailchimp/Brevo، أو ربط API لاحقًا |
 | تحديد عدد محاولات الدخول | غير موجود حاليًا | إن نُشر الموقع للعموم بكلمة مرور ضعيفة | يُستحسن وضع الخادم خلف Cloudflare أو إضافة rate limit |
 
 ## إضافة ميزة جديدة

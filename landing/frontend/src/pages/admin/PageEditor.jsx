@@ -140,6 +140,18 @@ function SettingsEditor({ d, setD }) {
       <div className="card space-y-3 p-4">
         <h3 className="font-bold">{t('admin.editor.cta')}</h3>
         <Toggle label={t('admin.editor.form_enabled')} checked={s.form_enabled} onChange={(v) => setS('form_enabled', v)} />
+        <label className="block"><span className="label">{t('admin.editor.form_mode')}</span>
+          <select className="input" value={s.form_mode} onChange={(e) => setS('form_mode', e.target.value)}>
+            <option value="signup">{t('admin.editor.form_mode_signup')}</option>
+            <option value="gift">{t('admin.editor.form_mode_gift')}</option>
+          </select>
+        </label>
+        {s.form_mode === 'gift' && (
+          <div className="rounded-xl bg-brand-soft p-3">
+            <ImageField kind="pdf" label={t('admin.editor.gift_file')} value={s.gift_file} onChange={(v) => setS('gift_file', v)} />
+            <p className="mt-2 text-xs text-muted">{t('admin.editor.gift_hint')}</p>
+          </div>
+        )}
         <Text label={t('admin.editor.whatsapp_number')} dir="ltr" placeholder="2126XXXXXXXX" value={s.whatsapp_number} onChange={(v) => setS('whatsapp_number', v)} />
         <Text label={t('admin.editor.payment_url')} dir="ltr" placeholder="https://…" value={s.payment_url} onChange={(v) => setS('payment_url', v)} />
         <p className="text-xs text-muted">{t('admin.editor.cta_hint')}</p>

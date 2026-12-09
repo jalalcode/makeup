@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { ArrowDown, ArrowUp, ImagePlus, Plus, Trash2 } from 'lucide-react'
+import { ArrowDown, ArrowUp, FileText, ImagePlus, Plus, Trash2 } from 'lucide-react'
 import { uploadImage } from '../../hooks/useAdmin'
 import { assetUrl } from '../../api/client'
 
@@ -48,7 +48,7 @@ export function ListEditor({ items, onChange, empty, renderItem }) {
   )
 }
 
-export function ImageField({ label, value, onChange }) {
+export function ImageField({ label, value, onChange, kind = 'image' }) {
   const { t } = useTranslation()
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState(null)
@@ -70,13 +70,16 @@ export function ImageField({ label, value, onChange }) {
     <div>
       <span className="label">{label}</span>
       <div className="flex items-center gap-3">
-        {value ? <img src={assetUrl(value)} alt="" className="h-16 w-16 rounded-lg object-cover" /> : <div className="grid h-16 w-16 place-items-center rounded-lg bg-black/5 text-muted"><ImagePlus size={20} /></div>}
+        {kind === 'pdf' ? (
+          <a href={value ? assetUrl(value) : undefined} target="_blank" rel="noreferrer" className={`grid h-16 w-16 place-items-center rounded-lg ${value ? 'bg-brand-soft text-brand' : 'bg-black/5 text-muted'}`} title={value}><FileText size={22} /></a>
+        ) : value ? <img src={assetUrl(value)} alt="" className="h-16 w-16 rounded-lg object-cover" /> : <div className="grid h-16 w-16 place-items-center rounded-lg bg-black/5 text-muted"><ImagePlus size={20} /></div>}
         <label className="btn-ghost">
-          {busy ? t('common.uploading') : t('common.choose_image')}
-          <input type="file" accept="image/png,image/jpeg,image/webp,image/gif" className="hidden" onChange={pick} disabled={busy} />
+          {busy ? t('common.uploading') : t(kind === 'pdf' ? 'common.choose_file' : 'common.choose_image')}
+          <input type="file" accept={kind === 'pdf' ? 'application/pdf' : 'image/png,image/jpeg,image/webp,image/gif'} className="hidden" onChange={pick} disabled={busy} />
         </label>
         {value && <button type="button" className="btn-danger" onClick={() => onChange('')}>{t('common.remove')}</button>}
       </div>
+      {kind === 'pdf' && value && <p className="mt-1 truncate text-xs text-muted" dir="ltr">{value}</p>}
       {error && <p className="mt-1 text-sm text-red-700">{t(error)}</p>}
     </div>
   )

@@ -34,7 +34,7 @@ class Lead(SQLModel, table=True):
 
 
 class Event(SQLModel, table=True):
-    """One row per tracked action: view | whatsapp | pay | lead."""
+    """One row per tracked action: view | whatsapp | pay | download | lead."""
 
     id: int | None = Field(default=None, primary_key=True)
     page_id: int = Field(foreign_key="page.id", index=True)

@@ -16,7 +16,7 @@ for (const f of walk(join(root, 'src')).filter((f) => f.endsWith('.jsx') || f.en
   }
 }
 // backend error/message keys
-for (const k of ['errors.unauthorized', 'errors.not_found', 'errors.generic', 'errors.validation', 'errors.slug_taken', 'errors.bad_password', 'errors.form_closed', 'errors.bad_file_type', 'errors.file_too_big', 'errors.network'])
+for (const k of ['errors.unauthorized', 'errors.not_found', 'errors.generic', 'errors.validation', 'errors.slug_taken', 'errors.bad_password', 'errors.form_closed', 'errors.bad_file_type', 'errors.file_too_big', 'errors.network', 'errors.email_required', 'errors.phone_required'])
   if (!keys.ar.has(k)) { console.error(`backend key missing: ${k}`); bad++ }
 console.log(bad ? `${bad} problem(s)` : `locales OK (${langs.join(', ')}, ${keys.ar.size} keys)`)
 process.exit(bad ? 1 : 0)

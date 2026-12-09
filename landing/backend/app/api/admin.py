@@ -15,7 +15,7 @@ from app.services import leads, pages
 
 router = APIRouter(prefix="/api/admin", tags=["admin"])
 auth = [Depends(require_admin)]
-IMAGE_EXT = {".png", ".jpg", ".jpeg", ".webp", ".gif"}
+UPLOAD_EXT = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".pdf"}
 
 
 @router.post("/login")
@@ -39,7 +39,7 @@ def list_pages(db: Session = Depends(get_session)):
         rows.append({
             "id": p.id, "slug": p.slug, "name": p.name, "published": p.published,
             "langs": p.langs, "updated_at": p.updated_at.isoformat(),
-            "stats": stats.get(p.id, {"view": 0, "whatsapp": 0, "pay": 0, "lead": 0}),
+            "stats": stats.get(p.id, {"view": 0, "whatsapp": 0, "pay": 0, "download": 0, "lead": 0}),
         })
     return ok(rows)
 
@@ -113,9 +113,11 @@ def delete_lead(lead_id: int, db: Session = Depends(get_session)):
 @router.post("/uploads", dependencies=auth, status_code=201)
 async def upload(file: UploadFile = File(...)):
     ext = Path(file.filename or "").suffix.lower()
-    if ext not in IMAGE_EXT:
+    if ext not in UPLOAD_EXT:
         raise fail("errors.bad_file_type", status_code=415)
     data = await file.read(settings.max_upload_mb * 1024 * 1024 + 1)
+    if ext == ".pdf" and not data.startswith(b"%PDF"):
+        raise fail("errors.bad_file_type", status_code=415)
     if len(data) > settings.max_upload_mb * 1024 * 1024:
         raise fail("errors.file_too_big", status_code=413)
     settings.upload_dir.mkdir(parents=True, exist_ok=True)

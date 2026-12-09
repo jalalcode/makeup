@@ -1,7 +1,10 @@
 """Starter content for new pages. The "course" template is drawn from the
 makeup course (makeup.ar.course.json); testimonials and prices are placeholders
 to be replaced in the admin before publishing."""
-from app.schemas import LANGS, LangContent
+from app.schemas import LANGS, LangContent, PageSettings, Section, SECTION_KEYS
+
+GIFT_FILE = "/gifts/dalil-malamihi.pdf"  # built by tools/lead_magnet/build.mjs (Arabic)
+GIFT_COVER = "/gifts/dalil-malamihi-cover.jpg"
 
 COURSE: dict[str, dict] = {
     "ar": {
@@ -186,12 +189,63 @@ COURSE: dict[str, dict] = {
 }
 
 
+GIFT_LEARN = {
+    "ar": ["شكل وجهكِ من ستة أشكال، بأربعة قياسات بسيطة", "درجة بشرتكِ التحتية بثلاثة اختبارات في البيت", "نوع بشرتكِ والقوام الذي يناسبه", "شكل عينيكِ بثلاثة أسئلة أمام المرآة", "الكونتور والبلاشر وألوان أحمر الشفاه التي تناسبكِ", "بطاقة «ملامحي» قابلة للطباعة"],
+    "fr": ["La forme de votre visage parmi six, avec quatre mesures simples", "Le sous-ton de votre peau grâce à trois tests maison", "Votre type de peau et la texture qui lui convient", "La forme de vos yeux en trois questions devant le miroir", "Contouring, blush et rouges à lèvres qui vous vont", "Une fiche « Mes traits » à imprimer"],
+    "en": ["Your face shape among six, with four simple measurements", "Your skin undertone with three at-home tests", "Your skin type and the texture that suits it", "Your eye shape with three questions in the mirror", "The contour, blush and lipstick shades that suit you", "A printable \"My features\" card"],
+}
+
+GIFT: dict[str, dict] = {
+    "ar": {
+        "hero": {"badge": "دليل PDF مجاني · 10 صفحات", "headline": "اكتشفي ملامحكِ في 15 دقيقة", "subheadline": "دليل مجاني من دورة «سيدة الجمال»: تعرّفي على شكل وجهكِ ودرجة بشرتكِ ونوعها وشكل عينيكِ، بمرآة وضوء النهار فقط. اتركي بريدكِ وحمّليه فورًا.", "cta_label": "أريد الدليل المجاني"},
+        "learn": {"title": "ماذا ستجدين في الدليل؟", "items": GIFT_LEARN["ar"]},
+        "faq": {"title": "أسئلة شائعة", "items": [
+            {"q": "هل الدليل مجاني فعلًا؟", "a": "نعم. تتركين بريدكِ الإلكتروني فيظهر زر التحميل مباشرة."},
+            {"q": "هل أحتاج أدوات خاصة؟", "a": "لا. مرآة قرب نافذة، وشريط قياس أو خيط، وقطعة ذهبية وأخرى فضية."},
+            {"q": "ماذا ستفعلون ببريدي؟", "a": "نرسل لكِ أحيانًا نصائح وأخبار الدورة، ويمكنكِ طلب الحذف في أي وقت."},
+        ]},
+        "form": {"title": "احصلي على الدليل", "text": "اكتبي اسمكِ وبريدكِ الإلكتروني، ثم حمّلي الدليل فورًا."},
+        "whatsapp_message": "السلام عليكم، حمّلتُ الدليل المجاني وأريد معرفة المزيد عن دورة سيدة الجمال.",
+        "seo": {"title": "دليل مجاني: اكتشفي ملامحكِ في 15 دقيقة", "description": "دليل PDF مجاني لمعرفة شكل وجهكِ ودرجة بشرتكِ ونوعها وشكل عينيكِ، مع نصائح مكياج تناسبكِ."},
+    },
+    "fr": {
+        "hero": {"badge": "Guide PDF gratuit · 10 pages (en arabe)", "headline": "Découvrez vos traits en 15 minutes", "subheadline": "Un guide gratuit de la formation « Dame de beauté » : forme du visage, sous-ton, type de peau et forme des yeux, avec un miroir et la lumière du jour. Laissez votre e-mail et téléchargez-le tout de suite.", "cta_label": "Je veux le guide gratuit"},
+        "learn": {"title": "Dans ce guide", "items": GIFT_LEARN["fr"]},
+        "faq": {"title": "Questions fréquentes", "items": [
+            {"q": "Le guide est-il vraiment gratuit ?", "a": "Oui. Laissez votre e-mail et le bouton de téléchargement apparaît aussitôt."},
+            {"q": "Que ferez-vous de mon e-mail ?", "a": "Nous vous enverrons parfois des conseils et des nouvelles de la formation ; vous pouvez demander la suppression à tout moment."},
+        ]},
+        "form": {"title": "Recevez le guide", "text": "Indiquez votre prénom et votre e-mail, puis téléchargez le guide."},
+        "whatsapp_message": "Bonjour, j'ai téléchargé le guide gratuit et j'aimerais en savoir plus sur la formation.",
+        "seo": {"title": "Guide gratuit : découvrez vos traits en 15 minutes", "description": "Guide PDF gratuit pour connaître la forme de votre visage, votre sous-ton, votre type de peau et la forme de vos yeux."},
+    },
+    "en": {
+        "hero": {"badge": "Free PDF guide · 10 pages (in Arabic)", "headline": "Discover your features in 15 minutes", "subheadline": "A free guide from the Lady of Beauty course: face shape, undertone, skin type and eye shape, with just a mirror and daylight. Leave your email and download it right away.", "cta_label": "Get the free guide"},
+        "learn": {"title": "Inside the guide", "items": GIFT_LEARN["en"]},
+        "faq": {"title": "FAQ", "items": [
+            {"q": "Is the guide really free?", "a": "Yes. Leave your email and the download button appears right away."},
+            {"q": "What will you do with my email?", "a": "We'll occasionally send tips and course news; you can ask us to delete it at any time."},
+        ]},
+        "form": {"title": "Get the guide", "text": "Enter your name and email, then download the guide."},
+        "whatsapp_message": "Hello, I downloaded the free guide and would like to know more about the course.",
+        "seo": {"title": "Free guide: discover your features in 15 minutes", "description": "A free PDF guide to find your face shape, undertone, skin type and eye shape."},
+    },
+}
+
+GIFT_SECTIONS = ("hero", "learn", "form", "faq")
+
+
 def starter_content(template: str, langs: list[str]) -> dict[str, dict]:
-    out = {}
-    for lang in langs:
-        src = COURSE.get(lang, {}) if template == "course" else {}
-        out[lang] = LangContent.model_validate(src).model_dump(mode="json")
-    return out
+    src_map = {"course": COURSE, "gift": GIFT}.get(template, {})
+    return {lang: LangContent.model_validate(src_map.get(lang, {})).model_dump(mode="json") for lang in langs}
 
 
-assert set(COURSE) == set(LANGS)
+def starter_settings(template: str) -> dict:
+    s = PageSettings()
+    if template == "gift":
+        s.form_mode, s.gift_file, s.hero_image = "gift", GIFT_FILE, GIFT_COVER
+        s.sections = [Section(key=k) for k in GIFT_SECTIONS] + [Section(key=k, enabled=False) for k in SECTION_KEYS if k not in GIFT_SECTIONS]
+    return s.model_dump(mode="json")
+
+
+assert set(COURSE) == set(GIFT) == set(LANGS)

@@ -1,68 +1,205 @@
 {
-  "langs": { "ar": "Arabe", "fr": "Français", "en": "Anglais" },
+  "langs": {
+    "ar": "Arabe",
+    "fr": "Français",
+    "en": "Anglais"
+  },
   "common": {
-    "loading": "Chargement…", "save": "Enregistrer", "saving": "Enregistrement…", "edit": "Modifier", "delete": "Supprimer", "add": "Ajouter",
-    "remove": "Retirer", "close": "Fermer", "back": "Retour", "up": "Monter", "down": "Descendre", "sending": "Envoi…",
-    "uploading": "Envoi…", "choose_image": "Choisir une image"
+    "loading": "Chargement…",
+    "save": "Enregistrer",
+    "saving": "Enregistrement…",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "add": "Ajouter",
+    "remove": "Retirer",
+    "close": "Fermer",
+    "back": "Retour",
+    "up": "Monter",
+    "down": "Descendre",
+    "sending": "Envoi…",
+    "uploading": "Envoi…",
+    "choose_image": "Choisir une image",
+    "choose_file": "Choisir un PDF"
   },
   "errors": {
-    "generic": "Une erreur est survenue, réessayez.", "network": "Impossible de joindre le serveur.", "not_found": "Introuvable.",
-    "unauthorized": "Session expirée, reconnectez-vous.", "bad_password": "Mot de passe incorrect.",
-    "validation": "Certains champs sont invalides", "slug_taken": "Ce lien est déjà utilisé par une autre page.",
-    "form_closed": "Les inscriptions sont fermées.", "bad_file_type": "Type de fichier refusé (PNG, JPG, WEBP ou GIF).",
-    "file_too_big": "Fichier trop volumineux."
+    "generic": "Une erreur est survenue, réessayez.",
+    "network": "Impossible de joindre le serveur.",
+    "not_found": "Introuvable.",
+    "unauthorized": "Session expirée, reconnectez-vous.",
+    "bad_password": "Mot de passe incorrect.",
+    "validation": "Certains champs sont invalides",
+    "slug_taken": "Ce lien est déjà utilisé par une autre page.",
+    "form_closed": "Les inscriptions sont fermées.",
+    "bad_file_type": "Type de fichier refusé (PNG, JPG, WEBP, GIF ou PDF).",
+    "file_too_big": "Fichier trop volumineux.",
+    "email_required": "Indiquez votre e-mail.",
+    "phone_required": "Indiquez votre numéro de téléphone."
   },
   "sections": {
-    "hero": "En-tête", "video": "Vidéo de présentation", "learn": "Ce que vous apprendrez", "units": "Modules",
-    "countdown": "Compte à rebours", "pricing": "Prix", "testimonials": "Avis", "faq": "FAQ", "form": "Formulaire d'inscription"
+    "hero": "En-tête",
+    "video": "Vidéo de présentation",
+    "learn": "Ce que vous apprendrez",
+    "units": "Modules",
+    "countdown": "Compte à rebours",
+    "pricing": "Prix",
+    "testimonials": "Avis",
+    "faq": "FAQ",
+    "form": "Formulaire d'inscription"
   },
   "stats": {
-    "view": "Visites", "lead": "Inscriptions", "conversion": "Conversion", "whatsapp": "Clics WhatsApp", "pay": "Clics paiement",
-    "day": "Jour", "daily_views": "Visites par jour", "days": "{{n}} jours", "table": "Tableau", "chart": "Graphique", "all_time": "Totaux depuis la création de la page."
+    "view": "Visites",
+    "lead": "Inscriptions",
+    "conversion": "Conversion",
+    "whatsapp": "Clics WhatsApp",
+    "pay": "Clics paiement",
+    "day": "Jour",
+    "daily_views": "Visites par jour",
+    "days": "{{n}} jours",
+    "table": "Tableau",
+    "chart": "Graphique",
+    "all_time": "Totaux depuis la création de la page.",
+    "download": "Téléchargements"
   },
   "landing": {
-    "unit": "Module {{n}}", "whatsapp": "Contactez-nous sur WhatsApp", "pay": "Finaliser le paiement",
-    "not_found": "Cette page n'existe pas.", "no_page": "Aucune page publiée pour le moment.",
-    "time": { "d": "jours", "h": "heures", "m": "min", "s": "sec" },
-    "form": { "title": "Inscrivez-vous", "name": "Nom", "phone": "Téléphone / WhatsApp", "city": "Ville", "email": "E-mail", "submit": "Envoyer", "success": "Merci ! Votre demande est bien reçue, nous vous contacterons bientôt." }
+    "unit": "Module {{n}}",
+    "whatsapp": "Contactez-nous sur WhatsApp",
+    "pay": "Finaliser le paiement",
+    "not_found": "Cette page n'existe pas.",
+    "no_page": "Aucune page publiée pour le moment.",
+    "time": {
+      "d": "jours",
+      "h": "heures",
+      "m": "min",
+      "s": "sec"
+    },
+    "form": {
+      "title": "Inscrivez-vous",
+      "name": "Nom",
+      "phone": "Téléphone / WhatsApp",
+      "city": "Ville",
+      "email": "E-mail",
+      "submit": "Envoyer",
+      "success": "Merci ! Votre demande est bien reçue, nous vous contacterons bientôt."
+    },
+    "gift": {
+      "title": "Recevez le guide gratuit",
+      "submit": "Envoyez-moi le guide",
+      "success": "Merci ! Votre guide est prêt.",
+      "download": "Télécharger le guide (PDF)",
+      "privacy": "Nous ne partageons jamais votre e-mail ; vous pouvez demander sa suppression à tout moment."
+    }
   },
   "admin": {
-    "title": "Pages de vente", "logout": "Déconnexion",
-    "nav": { "pages": "Pages", "leads": "Inscrites" },
-    "login": { "title": "Connexion admin", "password": "Mot de passe", "submit": "Se connecter" },
+    "title": "Pages de vente",
+    "logout": "Déconnexion",
+    "nav": {
+      "pages": "Pages",
+      "leads": "Inscrites"
+    },
+    "login": {
+      "title": "Connexion admin",
+      "password": "Mot de passe",
+      "submit": "Se connecter"
+    },
     "pages": {
-      "title": "Pages de vente", "new": "Nouvelle page", "empty": "Aucune page pour le moment.", "published": "Publiée", "draft": "Brouillon",
-      "duplicate": "Dupliquer", "confirm_delete": "Supprimer la page « {{name}} » avec ses inscriptions et statistiques ? Action irréversible."
+      "title": "Pages de vente",
+      "new": "Nouvelle page",
+      "empty": "Aucune page pour le moment.",
+      "published": "Publiée",
+      "draft": "Brouillon",
+      "duplicate": "Dupliquer",
+      "confirm_delete": "Supprimer la page « {{name}} » avec ses inscriptions et statistiques ? Action irréversible."
     },
     "new": {
-      "title": "Nouvelle page de vente", "name": "Nom interne", "slug": "Lien", "slug_help": "Lettres minuscules, chiffres et tirets uniquement, ex. ramadan-offer.",
-      "template": "Point de départ", "template_course": "Contenu de la formation (à adapter)", "template_blank": "Page vide",
-      "langs": "Langues", "create": "Créer"
+      "title": "Nouvelle page de vente",
+      "name": "Nom interne",
+      "slug": "Lien",
+      "slug_help": "Lettres minuscules, chiffres et tirets uniquement, ex. ramadan-offer.",
+      "template": "Point de départ",
+      "template_course": "Contenu de la formation (à adapter)",
+      "template_blank": "Page vide",
+      "langs": "Langues",
+      "create": "Créer",
+      "template_gift": "Guide gratuit contre e-mail"
     },
     "editor": {
-      "tabs": { "content": "Contenu", "sections": "Sections", "settings": "Réglages", "stats": "Statistiques" },
-      "saved": "Enregistré", "open": "Ouvrir la page", "preview": "Aperçu", "published": "Publiée (visible par les visiteuses)",
-      "default_lang": "Langue par défaut", "general": "Général", "look": "Apparence et médias", "color": "Couleur principale",
-      "hero_image": "Image d'en-tête", "video_url": "Lien vidéo (YouTube ou fichier mp4)", "countdown_end": "Fin de l'offre (compte à rebours)",
-      "cta": "Bouton d'inscription", "form_enabled": "Formulaire activé", "whatsapp_number": "Numéro WhatsApp (format international)",
+      "tabs": {
+        "content": "Contenu",
+        "sections": "Sections",
+        "settings": "Réglages",
+        "stats": "Statistiques"
+      },
+      "saved": "Enregistré",
+      "open": "Ouvrir la page",
+      "preview": "Aperçu",
+      "published": "Publiée (visible par les visiteuses)",
+      "default_lang": "Langue par défaut",
+      "general": "Général",
+      "look": "Apparence et médias",
+      "color": "Couleur principale",
+      "hero_image": "Image d'en-tête",
+      "video_url": "Lien vidéo (YouTube ou fichier mp4)",
+      "countdown_end": "Fin de l'offre (compte à rebours)",
+      "cta": "Bouton d'inscription",
+      "form_enabled": "Formulaire activé",
+      "whatsapp_number": "Numéro WhatsApp (format international)",
       "payment_url": "Lien de paiement externe",
       "cta_hint": "Le bouton principal mène au formulaire s'il est activé, sinon au paiement, sinon à WhatsApp. Le bouton du prix ouvre le lien de paiement s'il existe.",
       "sections_hint": "Réordonnez avec les flèches et masquez ce qui est inutile. Une section sans contenu (vidéo sans lien, offre expirée) est masquée automatiquement.",
-      "video_hint": "Le lien de la vidéo se règle dans l'onglet Réglages.", "countdown_hint": "La date de fin se règle dans Réglages ; le compteur disparaît ensuite.",
-      "testimonials_hint": "N'utilisez que de vrais avis, avec l'accord de leurs autrices.", "extra": "WhatsApp et référencement",
-      "preview_form_off": "Formulaire désactivé dans l'aperçu.", "draft_banner": "Brouillon : cette page n'est pas publiée ; vous la voyez car vous êtes connectée."
+      "video_hint": "Le lien de la vidéo se règle dans l'onglet Réglages.",
+      "countdown_hint": "La date de fin se règle dans Réglages ; le compteur disparaît ensuite.",
+      "testimonials_hint": "N'utilisez que de vrais avis, avec l'accord de leurs autrices.",
+      "extra": "WhatsApp et référencement",
+      "preview_form_off": "Formulaire désactivé dans l'aperçu.",
+      "draft_banner": "Brouillon : cette page n'est pas publiée ; vous la voyez car vous êtes connectée.",
+      "form_mode": "Type de formulaire",
+      "form_mode_signup": "Inscription : nom et téléphone",
+      "form_mode_gift": "Cadeau : nom et e-mail, puis téléchargement",
+      "gift_file": "Fichier offert (PDF)",
+      "gift_hint": "Le bouton de téléchargement n'apparaît qu'après l'envoi de l'e-mail. Guide fourni : /gifts/dalil-malamihi.pdf"
     },
     "fields": {
-      "badge": "Badge", "headline": "Titre principal", "subheadline": "Description", "cta_label": "Texte du bouton", "title": "Titre", "text": "Texte",
-      "price": "Prix", "old_price": "Ancien prix", "currency": "Devise", "features": "Avantages", "note": "Note",
-      "name": "Nom", "city": "Ville", "question": "Question", "answer": "Réponse",
-      "whatsapp_message": "Message WhatsApp prérempli", "seo_title": "Titre pour les moteurs de recherche", "seo_description": "Description pour les moteurs de recherche"
+      "badge": "Badge",
+      "headline": "Titre principal",
+      "subheadline": "Description",
+      "cta_label": "Texte du bouton",
+      "title": "Titre",
+      "text": "Texte",
+      "price": "Prix",
+      "old_price": "Ancien prix",
+      "currency": "Devise",
+      "features": "Avantages",
+      "note": "Note",
+      "name": "Nom",
+      "city": "Ville",
+      "question": "Question",
+      "answer": "Réponse",
+      "whatsapp_message": "Message WhatsApp prérempli",
+      "seo_title": "Titre pour les moteurs de recherche",
+      "seo_description": "Description pour les moteurs de recherche"
     },
     "leads": {
-      "title": "Inscrites", "filter": "Filtrer par page", "all_pages": "Toutes les pages", "empty": "Aucune inscription pour le moment.",
+      "title": "Inscrites",
+      "filter": "Filtrer par page",
+      "all_pages": "Toutes les pages",
+      "empty": "Aucune inscription pour le moment.",
       "confirm_delete": "Supprimer cette inscription ?",
-      "col": { "date": "Date", "name": "Nom", "phone": "Téléphone", "city": "Ville", "email": "E-mail", "page": "Page", "lang": "Langue", "status": "Statut" },
-      "status": { "new": "Nouvelle", "contacted": "Contactée", "paid": "Payé", "cancelled": "Annulée" }
+      "col": {
+        "date": "Date",
+        "name": "Nom",
+        "phone": "Téléphone",
+        "city": "Ville",
+        "email": "E-mail",
+        "page": "Page",
+        "lang": "Langue",
+        "status": "Statut"
+      },
+      "status": {
+        "new": "Nouvelle",
+        "contacted": "Contactée",
+        "paid": "Payé",
+        "cancelled": "Annulée"
+      }
     }
   }
 }

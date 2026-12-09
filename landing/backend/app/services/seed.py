@@ -9,7 +9,12 @@ def seed_demo(db: Session) -> None:
     """Create one example page on an empty database."""
     if db.exec(select(Page)).first():
         return
-    page = pages.create(db, PageCreate(name="الصفحة الرئيسية للدورة", slug="sayidat-al-jamal", langs=list(LANGS)))
-    page.published = True
-    db.add(page)
+    demo = [
+        PageCreate(name="الصفحة الرئيسية للدورة", slug="sayidat-al-jamal", langs=list(LANGS)),
+        PageCreate(name="الدليل المجاني مقابل البريد", slug="dalil-majani", template="gift", langs=["ar"]),
+    ]
+    for data in demo:
+        page = pages.create(db, data)
+        page.published = True
+        db.add(page)
     db.commit()

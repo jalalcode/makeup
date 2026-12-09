@@ -7,7 +7,7 @@ from sqlmodel import Session, select
 from app.core.responses import fail
 from app.models import Event, Lead, Page, now
 from app.schemas import LangContent, PageCreate, PageSettings, PageUpdate
-from app.services.templates import starter_content
+from app.services.templates import starter_content, starter_settings
 
 
 def page_out(p: Page) -> dict:
@@ -49,7 +49,7 @@ def create(db: Session, data: PageCreate) -> Page:
         name=data.name,
         langs=data.langs,
         default_lang=data.langs[0],
-        settings=PageSettings().model_dump(mode="json"),
+        settings=starter_settings(data.template),
         content=starter_content(data.template, data.langs),
     )
     db.add(page)
@@ -107,7 +107,7 @@ def delete(db: Session, page: Page) -> None:
 
 def totals(db: Session) -> dict[int, dict]:
     """{page_id: {view, whatsapp, pay, lead}} for all pages."""
-    out: dict[int, dict] = defaultdict(lambda: {"view": 0, "whatsapp": 0, "pay": 0, "lead": 0})
+    out: dict[int, dict] = defaultdict(lambda: {"view": 0, "whatsapp": 0, "pay": 0, "download": 0, "lead": 0})
     for pid, kind, n in db.exec(select(Event.page_id, Event.kind, func.count()).group_by(Event.page_id, Event.kind)):
         out[pid][kind] = n
     for pid, n in db.exec(select(Lead.page_id, func.count()).group_by(Lead.page_id)):
@@ -117,7 +117,7 @@ def totals(db: Session) -> dict[int, dict]:
 
 def daily(db: Session, page_id: int, days: int) -> list[dict]:
     start = date.today() - timedelta(days=days - 1)
-    series = {(start + timedelta(d)).isoformat(): {"view": 0, "whatsapp": 0, "pay": 0, "lead": 0} for d in range(days)}
+    series = {(start + timedelta(d)).isoformat(): {"view": 0, "whatsapp": 0, "pay": 0, "download": 0, "lead": 0} for d in range(days)}
     rows = db.exec(
         select(Event.day, Event.kind, func.count())
         .where(Event.page_id == page_id, Event.day >= start.isoformat())

@@ -47,6 +47,8 @@ app.include_router(admin.router)
 
 settings.upload_dir.mkdir(parents=True, exist_ok=True)
 app.mount("/uploads", StaticFiles(directory=settings.upload_dir), name="uploads")
+if settings.gifts_dir.is_dir():
+    app.mount("/gifts", StaticFiles(directory=settings.gifts_dir), name="gifts")
 
 # Production: serve the built React app (frontend/dist) from the same server.
 dist = settings.frontend_dist

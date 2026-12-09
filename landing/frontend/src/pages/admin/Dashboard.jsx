@@ -39,6 +39,7 @@ function NewPageDialog({ onClose }) {
           <span className="label">{t('admin.new.template')}</span>
           <select className="input" value={f.template} onChange={(e) => setF({ ...f, template: e.target.value })}>
             <option value="course">{t('admin.new.template_course')}</option>
+            <option value="gift">{t('admin.new.template_gift')}</option>
             <option value="blank">{t('admin.new.template_blank')}</option>
           </select>
         </div>

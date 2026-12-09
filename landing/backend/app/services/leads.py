@@ -27,6 +27,11 @@ def lead_out(lead: Lead, slug: str | None = None) -> dict:
 def create(db: Session, page: Page, data: LeadIn) -> Lead | None:
     if data.website:  # honeypot filled: pretend success, store nothing
         return None
+    mode = (page.settings or {}).get("form_mode", "signup")
+    if mode == "gift" and not data.email:
+        raise fail("errors.email_required", status_code=422)
+    if mode == "signup" and not data.phone:
+        raise fail("errors.phone_required", status_code=422)
     lang = data.lang if data.lang in page.langs else page.default_lang
     lead = Lead(page_id=page.id, name=data.name.strip(), phone=data.phone, email=data.email, city=data.city.strip(), lang=lang)
     db.add(lead)
